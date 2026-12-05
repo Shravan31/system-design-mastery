@@ -15,6 +15,9 @@ This document preserves the learning workflow across chat windows. Treat it as t
 - Avoid overload: the learner is pursuing other learning projects alongside System Design.
 
 ## Documentation workflow
+
+- Use diagrams, flowcharts, tables, and other visuals whenever they make a concept or system relationship easier to understand than prose alone. Add visuals directly to the relevant lesson documentation (for example, Mermaid diagrams in Markdown when appropriate), and explain what the visual represents. Keep visuals purposeful, accurate, and consistent with the written explanation; they should clarify rather than decorate.
+- For architecture lessons, prefer a clear high-level diagram showing components, connections, and important data/request flows, then explain details in prose.
 - Document each completed lesson and assessment in this repository.
 - Preserve the learner's original assessment answers, with evaluation and feedback separately.
 - Update the relevant weekly README/checklist when a lesson is completed.
