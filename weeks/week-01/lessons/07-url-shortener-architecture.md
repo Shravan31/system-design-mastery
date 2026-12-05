@@ -19,6 +19,39 @@ Each application server can access Redis and the database. The database should n
 
 A load balancer improves availability by routing new requests away from unhealthy application servers. The load balancer itself also needs a highly available deployment; it is not automatically free of single points of failure.
 
+### Architecture diagram
+
+The diagram below shows the main components and their relationships. Each application server has an independent path to both shared services: Redis and the primary database. The primary database replicates data to the read replica.
+
+```mermaid
+flowchart TB
+    C[Clients] --> LB[Highly Available Load Balancer]
+    LB --> A1[Application Server 1]
+    LB --> A2[Application Server 2]
+    LB --> A3[Application Server 3]
+
+    A1 --> R[(Redis Cache)]
+    A2 --> R
+    A3 --> R
+
+    A1 --> P[(Primary Database)]
+    A2 --> P
+    A3 --> P
+
+    P -->|Replication| RR[(Read Replica)]
+
+    classDef entry fill:#172554,stroke:#60a5fa,color:#fff
+    classDef app fill:#27272a,stroke:#a1a1aa,color:#fff
+    classDef cache fill:#3b0764,stroke:#c084fc,color:#fff
+    classDef database fill:#052e16,stroke:#4ade80,color:#fff
+    class C,LB entry
+    class A1,A2,A3 app
+    class R cache
+    class P,RR database
+```
+
+*Conceptual diagram: the application servers independently access Redis and the primary database. Redis accelerates lookups; the primary database remains the durable source of truth.*
+
 ## 2. Create URL flow
 
 1. Client sends `POST /api/v1/urls` with the original URL and an idempotency key.
