@@ -21,7 +21,7 @@
 | 05 | [Database Basics & Schema](lessons/05-database-basics-and-schema.md) | Studied | Schema, constraints, concurrency, retention, SQL vs NoSQL, indexes |
 | 06 | [Short Code Generation](lessons/06-short-code-generation.md) | Studied | Base62, sequential vs random, birthday paradox, collision handling |
 | 07 | [URL Shortener Architecture](lessons/07-url-shortener-architecture.md) | Studied | End-to-end flows, caching, idempotency, scaling, failure scenarios |
-| 08 | Week 01 Assessment & Review | Upcoming | Consolidation |
+| 08 | [Week 01 Assessment & Review](assessments/lesson-08-assessment.md) | Complete | End-to-end interview-style assessment |
 
 ## Assessments
 - [Lesson 01 assessment](assessments/lesson-01-assessment.md)
@@ -31,6 +31,7 @@
 - [Lesson 05 assessment](assessments/lesson-05-assessment.md)
 - [Lesson 06 assessment](assessments/lesson-06-assessment.md)
 - [Lesson 07 assessment](assessments/lesson-07-assessment.md)
+- [Lesson 08 assessment](assessments/lesson-08-assessment.md)
 
 ## Weekly deliverable
 A URL shortener design document containing:
@@ -41,6 +42,11 @@ A URL shortener design document containing:
 - Short-code generation approach
 - Architecture diagram
 - Failure scenarios and trade-offs
+
+## Deliverables and review
+
+- [URL Shortener Design](url-shortener-design.md)
+- [Week 01 Learning Review](weekly-review.md) — READY WITH REVISION
 
 ## Weekly review
 - What can I explain without notes?
