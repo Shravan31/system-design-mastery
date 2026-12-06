@@ -15,7 +15,7 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
-| 01 | Requirements and capacity estimation | In progress | [Week 01 lessons](weeks/week-01/README.md) — Lessons 01–07 studied; next: Lesson 08 assessment and Week 01 design deliverable |
+| 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
 | 02 | Load balancing, gateways, CDN | Not started | |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
@@ -39,6 +39,15 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 | 22 | LLD and timed coding | Not started | |
 | 23 | Mixed mock interviews | Not started | |
 | 24 | Final revision and portfolio | Not started | |
+
+## Latest weekly review
+
+- Week: 01
+- Assessment: Completed; [Lesson 08 assessment](weeks/week-01/assessments/lesson-08-assessment.md)
+- Design deliverable: [URL Shortener Design](weeks/week-01/url-shortener-design.md)
+- Review: [Week 01 Learning Review](weeks/week-01/weekly-review.md)
+- Readiness: READY WITH REVISION
+- Main revision priorities: code-length recalculation with headroom; atomic idempotency; replica lag/read-after-write; failure semantics and DB overload protection.
 
 ## Weekly review log
 
