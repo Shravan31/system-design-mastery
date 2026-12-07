@@ -12,7 +12,25 @@ This document preserves the learning workflow across chat windows. Treat it as t
 - Assign only targeted resources (specific link/section, objective, and roughly 10–15 minutes when possible). Do not assign entire courses.
 - Apply concepts to the current system-design project and use assessments to check understanding.
 - Do not move to the next lesson until the learner feels comfortable, unless they explicitly ask to proceed.
-- Avoid overload: the learner is pursuing other learning projects alongside System Design.
+- Avoid overload: prioritize sustainable progress over completing multiple learning tracks simultaneously.
+
+## Revision and retention workflow
+
+The goal is not just to understand a concept during a conversation, but to recall and apply it independently later. Forgetting some details is normal; use structured retrieval and targeted revision to strengthen retention.
+
+Use this lightweight spaced-revision cycle:
+1. **After a lesson:** consolidate the key ideas by explaining them in the learner's own words and answering a few questions without simply copying notes.
+2. **After 2–3 days:** run a short recall check without notes. Identify what is remembered, partially remembered, or forgotten.
+3. **After about one week:** use an unfamiliar scenario to test whether the learner can apply the concept, not just repeat its definition.
+4. **After about one month:** revisit important concepts in a mixed review that combines material from earlier lessons/weeks.
+
+Guidelines:
+- Aim for roughly **15–20 minutes per revision session**. Keep revision focused; do not reread entire lessons by default.
+- Prefer active recall, explanation from memory, small calculations, and scenario-based questions over passive rereading.
+- Give hints progressively rather than immediately supplying the answer. Record whether an answer was independent, partially prompted, or reached after substantial guidance.
+- Maintain a focused list of topics that need revision and revisit them in later lessons and assessments. Carry unresolved gaps across weeks instead of treating a completed week as permanent mastery.
+- Adjust revision frequency based on performance: revisit weak or forgotten topics sooner; space out concepts the learner can reliably recall and apply.
+- Do not increase workload just because occasional forgetting occurs. Protect a sustainable pace and use revision to improve retention.
 
 ## Documentation workflow
 
@@ -21,6 +39,7 @@ This document preserves the learning workflow across chat windows. Treat it as t
 - Document each completed lesson and assessment in this repository.
 - Preserve the learner's original assessment answers, with evaluation and feedback separately.
 - Update the relevant weekly README/checklist when a lesson is completed.
+- Record significant revision outcomes and unresolved gaps in the relevant lesson/assessment or weekly review, and update the progress tracker when useful.
 - Use the connected GitHub tools for repository changes; report success only after the write confirms it.
 
 ## Weekly review — required at the end of every week
