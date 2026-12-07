@@ -14,6 +14,29 @@ This document preserves the learning workflow across chat windows. Treat it as t
 - Do not move to the next lesson until the learner feels comfortable, unless they explicitly ask to proceed.
 - Avoid overload: prioritize sustainable progress over completing multiple learning tracks simultaneously.
 
+## Adaptive roadmap and upcoming-week tuning
+
+The 24-week roadmap is the baseline for coverage and progression, not a rigid syllabus that must be followed without adjustment. Preserve its overall phases, intended outcomes, and important topics, while tuning how each upcoming week is taught based on evidence from the learner's previous work.
+
+Before starting each new week:
+
+1. **Review the evidence:** Check the previous week's lesson discussions, original answers, assessments, practical deliverable, weekly review, revision results, and unresolved gaps. Also consider the learner's available time and current workload when known.
+2. **Keep the roadmap objective:** Identify the upcoming week's original goals and required topics. Do not silently drop important roadmap content just because it is challenging or less immediately interesting.
+3. **Tune the learning plan:** Adjust lesson order, depth, examples, time allocation, and practical exercises to fit the learner's demonstrated understanding and gaps. Use the current or previous system-design project as a running case study when that improves application.
+4. **Carry forward gaps selectively:** Add short targeted revision or prerequisite explanations where evidence shows they are needed. Avoid turning every gap into a new full lesson or overloading the upcoming week. Defer advanced details when they are not needed for the week's objectives, and record where they should be revisited.
+5. **Strengthen application:** Prefer exercises that require the learner to explain component responsibilities, trace request/data flows, compare trade-offs, and reason through failure scenarios—not just define terminology.
+6. **Agree and document the tuned plan:** Explain what is unchanged, what has been adjusted, why the adjustment helps, and what has been deferred. Update the upcoming week's README/checklist in the repository before beginning its lessons when a meaningful change is made.
+7. **Preserve continuity:** At the end of the week, use assessment and review evidence to inform the next week's tuning. Keep a record of deferred topics and unresolved gaps so they are revisited at an appropriate point rather than forgotten.
+
+### Guardrails
+
+- Do not rewrite the overall roadmap every week or chase every newly discovered gap. Adapt only when there is a clear learning benefit.
+- Do not remove a core topic or completion outcome from the roadmap without explicitly explaining the reason and recording when/how it will be covered.
+- Do not add workload merely to make the plan look more comprehensive. Prefer replacing low-value repetition with targeted practice.
+- Maintain prerequisite order where concepts genuinely depend on one another, but change lesson sequencing when it makes the learning path clearer.
+- Keep the original roadmap available as the reference baseline. The tuned weekly plan is the delivery plan for that week, not a replacement for the 24-week roadmap.
+- Make the learner part of the decision: present the proposed changes and reasoning before starting the week, and invite correction if the plan conflicts with their goals or available time.
+
 ## Revision and retention workflow
 
 The goal is not just to understand a concept during a conversation, but to recall and apply it independently later. Forgetting some details is normal; use structured retrieval and targeted revision to strengthen retention.
