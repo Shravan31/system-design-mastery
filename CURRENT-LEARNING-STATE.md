@@ -13,6 +13,18 @@
 - **Available time:** Approximately 8–10 hours/week; avoid overloading the learner with parallel tracks.
 - **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and detailed lesson notes.
 
+## Practical Project Plan
+
+- **Project directory:** [projects/](projects/README.md). Extend the existing project briefs and Markdown files; do not create duplicate project structures.
+- **Implementation stack:** Python + FastAPI is the agreed default for course projects, with PostgreSQL, Redis, Docker, pytest, and load-testing tools introduced when relevant.
+- **Why this stack:** It builds on the learner's existing Python/FastAPI exposure and supports continuity with the planned AI-Mastery and StoryForge AI work after this System Design course.
+- **Learning boundary:** Architecture and system-design reasoning remain language/framework independent. FastAPI is the implementation vehicle, not the subject of the course.
+- **Active flagship:** URL Shortener, progressively implemented alongside the lessons.
+- **Later projects:** Notification Service (async systems), Chat Application (real-time communication), News Feed (feed/scaling), Video Platform (media delivery), Ride Booking (location/coordination), plus the existing LLD and Payment System milestones. Start each only when its concepts are taught.
+- **Project workflow:** requirements → design → implement → test → review. The learner makes key decisions and writes the core code; coaching focuses on explanation, review, and troubleshooting.
+- **Time guardrail:** Roughly 60% concepts/design, 30% implementation, 10% revision as a flexible starting point. Do not overload or start all projects at once.
+- **Detailed plan:** [projects/README.md](projects/README.md).
+
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
@@ -63,13 +75,15 @@ Latest learner answer: If a server's database connection pool is exhausted and D
 2. Use a focused, directly relevant reference for each substantial **Learn now** topic: link to the exact section where possible, name the heading, specify what to read/skip, objective, and estimated time. Avoid broad pages or implementation-specific references unless they match the learning objective.
 3. Continue Week 02 in the tuned sequence: reverse proxy → load balancing and health checks → API gateway → CDN → TLS termination → end-to-end URL shortener request journey → assessment.
 4. At lesson end, record learner's original answers, corrections, unresolved gaps, and a short next-session recall prompt.
-5. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
+5. When URL Shortener implementation begins, start with a small FastAPI vertical slice only after the relevant design decisions are understood; keep code and project notes in the existing `projects/` structure.
+6. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
 
 ## Continuity Checklist for a New Chat
 
 1. Read this file first.
 2. Read [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md).
 3. Read the current week's README and relevant detailed lesson notes/assessment.
-4. Resume from **Current Position**; do not make the learner repeat information already recorded.
-5. Ask one question at a time and do not advance until the current foundation is clear.
-6. Be candid about uncertainty; do not invent progress, scores, references, or repository updates.
+4. Read [projects/README.md](projects/README.md) before assigning project work.
+5. Resume from **Current Position**; do not make the learner repeat information already recorded.
+6. Ask one question at a time and do not advance until the current foundation is clear.
+7. Be candid about uncertainty; do not invent progress, scores, references, or repository updates.
