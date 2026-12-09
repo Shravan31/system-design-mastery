@@ -1,0 +1,75 @@
+# Current Learning State
+
+> Purpose: A compact handover document for continuing the course across ChatGPT conversations. GitHub is the course record; individual chats are temporary working sessions.
+>
+> **Maintenance rule:** Update this file at the end of each lesson or assessment. Keep it concise and link to detailed lesson notes rather than duplicating them.
+
+## Course
+
+- **Repository:** [system-design-mastery](https://github.com/Shravan31/system-design-mastery)
+- **Goal:** Build practical system-design skills for product-company interviews and long-term engineering growth.
+- **Baseline:** 24-week roadmap. The roadmap is a guide, not a rigid sequence; adapt depth, order, exercises, and time based on demonstrated understanding while preserving core outcomes.
+- **Learning style:** Balanced, conversation-first, practical, selected free references, diagrams where useful, honest feedback, active recall and revision.
+- **Available time:** Approximately 8–10 hours/week; avoid overloading the learner with parallel tracks.
+- **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and detailed lesson notes.
+
+## Current Position
+
+- **Week:** 02 — Request Path & Edge Components
+- **Current lesson:** Lesson 02 — Reverse Proxy and Load Balancing
+- **Running case study:** URL shortener
+- **Last completed topic:** Reverse proxy forwards requests to backend application servers; it does not inherently have to distribute traffic. Load balancing is a traffic-distribution function that may be configured within a reverse proxy.
+- **Current topic:** Health checks and backend availability.
+
+## Demonstrated Understanding
+
+### Week 01 — URL Shortener
+
+The learner has worked through functional/non-functional requirements, traffic and storage estimation, Base62 short-code sizing, collision handling, database uniqueness, Redis caching, cache stampede mitigation, primary/replica roles, and idempotency.
+
+Key design decisions/reasoning:
+- Database is the source of truth; Redis is an optimization.
+- Use a unique database constraint to protect short-code uniqueness and retry on collision.
+- Writes go to the primary; replica reads require awareness of replication lag/read-after-write behaviour.
+- Idempotency must distinguish same key/same request from same key/different request, and concurrency requires atomic enforcement.
+
+An earlier assessment was approximately 7.4/10. Treat this as a directional assessment, not a precise measurement. Continue gathering evidence through independent reasoning and practical application.
+
+### Week 02 — DNS
+
+The learner understands:
+- DNS resolves a domain name to an IP address using cached results or recursive resolution.
+- DNS is hierarchical/distributed (root, TLD, authoritative DNS).
+- TTL controls how long DNS answers may be cached; lowering TTL ahead of a planned migration can reduce stale-cache duration.
+- After DNS resolution, a typical HTTPS connection proceeds through transport setup and TLS before the HTTP request (with protocol-specific differences such as HTTP/3 over QUIC).
+- HTTPS/TLS protects application data in transit; destination IP remains visible for network routing.
+
+### Week 02 — Reverse Proxy / Load Balancing
+
+The learner understands:
+- The application server owns application business logic and produces the response.
+- A reverse proxy forwards client requests to backend servers and may route based on configuration.
+- A reverse proxy can forward all traffic to one backend; it only distributes across backends when configured to do so.
+- A reverse proxy can also provide load-balancing functionality.
+- When a backend is unhealthy, a configured load balancer should stop selecting it and route to healthy backends.
+- CPU utilisation is a useful overload signal but should not be the only health signal.
+- A server can be process-alive yet unable to serve requests; an application readiness check is more meaningful for determining whether it should receive traffic.
+
+Latest learner answer: If a server's database connection pool is exhausted and DB-dependent API calls fail, the server is unhealthy for serving that workload even if CPU and memory are low and the process is running. Readiness checks can detect this more effectively than process-alive checks, but must avoid overly aggressive dependency checks that remove all instances during transient failures.
+
+## Open Items / Next Steps
+
+1. Continue Week 02 Lesson 02: clarify liveness vs readiness vs performance/overload signals, and how health checks affect backend eligibility.
+2. Use a focused, directly relevant reference for each substantial **Learn now** topic: link to the exact section where possible, name the heading, specify what to read/skip, objective, and estimated time. Avoid broad pages or implementation-specific references unless they match the learning objective.
+3. Continue Week 02 in the tuned sequence: reverse proxy → load balancing and health checks → API gateway → CDN → TLS termination → end-to-end URL shortener request journey → assessment.
+4. At lesson end, record learner's original answers, corrections, unresolved gaps, and a short next-session recall prompt.
+5. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
+
+## Continuity Checklist for a New Chat
+
+1. Read this file first.
+2. Read [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md).
+3. Read the current week's README and relevant detailed lesson notes/assessment.
+4. Resume from **Current Position**; do not make the learner repeat information already recorded.
+5. Ask one question at a time and do not advance until the current foundation is clear.
+6. Be candid about uncertainty; do not invent progress, scores, references, or repository updates.
