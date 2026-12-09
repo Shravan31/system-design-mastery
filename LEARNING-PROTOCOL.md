@@ -9,6 +9,10 @@ This document preserves the learning workflow across chat windows. Treat it as t
   - **Learn now** — essential to understand for the current lesson.
   - **Know for now** — understand the basic idea; details can wait.
   - **Coming later** — explicitly defer it.
+- **Attach a learning reference to every “Learn now” concept:** When introducing or listing a concept as **Learn now**, provide a specific, directly accessible free reference beside it (a relevant documentation page, article, or focused video). Include a short title and direct URL, what the learner should focus on, and a realistic time budget—usually 5–15 minutes. State the expected learning objective so the learner knows what they should take away. Prefer a precise section/page over a broad course or playlist.
+- References are reinforcement, not a replacement for the conversation. Explain the concept interactively first or alongside the reference, and do not make the learner complete external reading before continuing unless it is genuinely needed.
+- Do not force a reference when a reliable, useful one is unavailable or the concept is adequately covered in the current explanation; say so briefly rather than inventing a link. Avoid assigning several resources for one small concept.
+- For **Know for now** and **Coming later**, normally give a concise explanation and defer detailed resources until the topic becomes **Learn now**.
 - Assign only targeted resources (specific link/section, objective, and roughly 10–15 minutes when possible). Do not assign entire courses.
 - Apply concepts to the current system-design project and use assessments to check understanding.
 - Do not move to the next lesson until the learner feels comfortable, unless they explicitly ask to proceed.
