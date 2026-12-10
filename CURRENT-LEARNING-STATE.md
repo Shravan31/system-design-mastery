@@ -28,13 +28,16 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current lesson:** Lesson 02 — Reverse Proxy, Load Balancing & Health Checks (documented; lesson consolidation complete)
-- **Next lesson:** Lesson 03 — API Gateway (started in conversation but paused at learner's request; resume only after confirming Lesson 02 is complete and answering any remaining revision prompts)
+- **Current week:** Week 02 — Request Path & Edge Components
+- **Current position:** Lessons 01 and 02 have been discussed and documented; both formal lesson assessments are still pending.
+- **Next planned work:** Administer Lesson 01 DNS assessment, then Lesson 02 Reverse Proxy / Load Balancing assessment. Do not resume Lesson 03 API Gateway until both are recorded and any required revision is addressed.
 - **Running case study:** URL shortener
-- **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md)
-- **Week 02 README:** [Lesson sequence and deliverables](weeks/week-02/README.md)
-- **Demonstrated topics:** reverse proxy vs load balancer; Round Robin, Weighted Round Robin, Least Connections, IP Hash; liveness vs readiness; DB connection-pool saturation; health-check thresholds; monitoring vs health checks; backend removal during DB failover.
-- **Remaining in Lesson 02:** A short independent revision/recall check and clarify any questions. Do not claim Week 02 or Lesson 02 is fully assessed until the learner completes the planned recall/assessment.
+- **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
+- **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
+- **Lesson 01 assessment:** [DNS assessment — pending](weeks/week-02/assessments/lesson-01-assessment.md)
+- **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md)
+- **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — pending](weeks/week-02/assessments/lesson-02-assessment.md)
+- **Assessment distinction:** Formative questions during teaching do not count as formal lesson assessments. Keep assessment status pending until answered and reviewed.
 
 ## Demonstrated Understanding
 
@@ -59,9 +62,13 @@ The learner understands:
 - After DNS resolution, a typical HTTPS connection proceeds through transport setup and TLS before the HTTP request (with protocol-specific differences such as HTTP/3 over QUIC).
 - HTTPS/TLS protects application data in transit; destination IP remains visible for network routing.
 
+### Week 02 — DNS
+
+Detailed lesson notes: [Lesson 01](weeks/week-02/lessons/01-dns.md). The lesson was discussed, but the formal assessment remains pending.
+
 ### Week 02 — Reverse Proxy / Load Balancing / Health Checks
 
-Detailed lesson notes: [Lesson 02](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md).
+Detailed lesson notes: [Lesson 02](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md). The lesson was discussed, but the formal assessment remains pending.
 
 The learner understands:
 - The application server owns application business logic and produces the response.
@@ -76,13 +83,13 @@ Latest learner answer: If a server's database connection pool is exhausted and D
 
 ## Open Items / Next Steps
 
-1. Finish a short independent recall check for Week 02 Lesson 02; use the lesson's revision prompts and record which answers are independent vs prompted.
-2. Resume Week 02 Lesson 03 — API Gateway only after the learner is ready; the first discussion was paused before the learner answered the request-aggregation question.
-3. Use a focused, directly relevant reference for each substantial **Learn now** topic: link to the exact section where possible, name the heading, specify what to read/skip, objective, and estimated time. Avoid broad pages or implementation-specific references unless they match the learning objective.
-4. Continue the tuned Week 02 sequence: DNS → reverse proxy/load balancing/health checks → API gateway → CDN → TLS termination → end-to-end URL shortener request journey → assessment.
-5. At each lesson end, record learner's original answers, corrections, unresolved gaps, and a short next-session recall prompt.
-6. When URL Shortener implementation begins, start with a small FastAPI vertical slice only after the relevant design decisions are understood; keep code and project notes in the existing `projects/` structure.
-7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
+1. Administer and document the Week 02 Lesson 01 DNS assessment; it has not yet been taken.
+2. Administer and document the Week 02 Lesson 02 Reverse Proxy / Load Balancing assessment; formative checks during teaching are not a substitute.
+3. Only after both lesson assessments, resume Lesson 03 API Gateway; its introductory discussion was paused before the learner's response.
+4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
+5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
+6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
+7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan.
 
 ## Continuity Checklist for a New Chat
 
