@@ -16,7 +16,7 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Load balancing, gateways, CDN | Not started | |
+| 02 | Request path and edge components | In progress | [Lesson 02 notes](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md); Lesson 02 discussion documented, Week 02 assessment pending |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
