@@ -19,35 +19,33 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 - [ ] **Lesson 01 — DNS**
   - How a domain name is resolved to an IP address.
   - Browser, operating-system and resolver caching; DNS TTL.
-  - Understand the role of recursive and authoritative DNS servers at a high level.
-- [ ] **Lesson 02 — Reverse proxy**
-  - Why clients communicate with an intermediary rather than individual application servers.
-  - Forward proxy vs reverse proxy at a basic level.
-  - Common responsibilities and how a reverse proxy relates to a load balancer.
-- [ ] **Lesson 03 — Load balancing**
-  - Why multiple application instances are useful.
-  - Round robin and least-connections as introductory distribution strategies.
-  - Health checks, unhealthy instances and capacity.
-  - Why stateless application servers make distribution easier.
-- [ ] **Lesson 04 — API gateway**
+  - Recursive and authoritative DNS servers at a high level.
+- [x] **Lesson 02 — Reverse proxy, load balancing & health checks**
+  - Reverse proxy responsibilities and how they differ from load balancing.
+  - Round Robin, Weighted Round Robin, Least Connections and IP Hash.
+  - Liveness vs readiness; health-check thresholds and backend eligibility.
+  - Monitoring/observability vs health checks; resource saturation and failure handling.
+  - Detailed notes: [Lesson 02](lesson-02-reverse-proxy-load-balancing.md).
+- [ ] **Lesson 03 — API Gateway**
   - Routing and cross-cutting responsibilities such as authentication and rate limiting.
   - How an API gateway differs from, and can overlap with, a reverse proxy.
-- [ ] **Lesson 05 — CDN**
+  - Request aggregation and client-facing API design.
+- [ ] **Lesson 04 — CDN**
   - Edge locations, caching and origin load reduction.
   - Cache hit/miss and TTL at a conceptual level.
-  - What content is suitable for caching and the trade-offs of caching redirects.
-- [ ] **Lesson 06 — TLS termination**
+  - What content is suitable for caching and trade-offs of caching redirects.
+- [ ] **Lesson 05 — TLS termination**
   - What HTTPS protects.
   - Where TLS can terminate: CDN/edge, load balancer or gateway.
   - What protection is needed on the internal network after termination.
-- [ ] **Lesson 07 — End-to-end architecture exercise**
+- [ ] **Lesson 06 — End-to-end architecture exercise**
   - Trace a URL-shortener redirect request and its response through the architecture.
-  - Explain which components are required, optional or combined in the proposed design.
-  - Identify at least two failure scenarios and explain the expected behaviour.
-- [ ] **Lesson 08 — Assessment**
+  - Explain which components are required, optional or combined.
+  - Identify at least two failure scenarios and expected behaviour.
+- [ ] **Lesson 07 — Assessment**
   - Explain the design without looking at prepared notes.
   - Defend component placement and trade-offs.
-  - Identify any remaining gaps and set the next revision priorities.
+  - Identify remaining gaps and set revision priorities.
 
 ## Week 01 retention checks
 
