@@ -28,10 +28,13 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current lesson:** Lesson 02 — Reverse Proxy and Load Balancing
+- **Current lesson:** Lesson 02 — Reverse Proxy, Load Balancing & Health Checks (documented; lesson consolidation complete)
+- **Next lesson:** Lesson 03 — API Gateway (started in conversation but paused at learner's request; resume only after confirming Lesson 02 is complete and answering any remaining revision prompts)
 - **Running case study:** URL shortener
-- **Last completed topic:** Reverse proxy forwards requests to backend application servers; it does not inherently have to distribute traffic. Load balancing is a traffic-distribution function that may be configured within a reverse proxy.
-- **Current topic:** Health checks and backend availability.
+- **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md)
+- **Week 02 README:** [Lesson sequence and deliverables](weeks/week-02/README.md)
+- **Demonstrated topics:** reverse proxy vs load balancer; Round Robin, Weighted Round Robin, Least Connections, IP Hash; liveness vs readiness; DB connection-pool saturation; health-check thresholds; monitoring vs health checks; backend removal during DB failover.
+- **Remaining in Lesson 02:** A short independent revision/recall check and clarify any questions. Do not claim Week 02 or Lesson 02 is fully assessed until the learner completes the planned recall/assessment.
 
 ## Demonstrated Understanding
 
@@ -56,7 +59,9 @@ The learner understands:
 - After DNS resolution, a typical HTTPS connection proceeds through transport setup and TLS before the HTTP request (with protocol-specific differences such as HTTP/3 over QUIC).
 - HTTPS/TLS protects application data in transit; destination IP remains visible for network routing.
 
-### Week 02 — Reverse Proxy / Load Balancing
+### Week 02 — Reverse Proxy / Load Balancing / Health Checks
+
+Detailed lesson notes: [Lesson 02](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md).
 
 The learner understands:
 - The application server owns application business logic and produces the response.
@@ -71,12 +76,13 @@ Latest learner answer: If a server's database connection pool is exhausted and D
 
 ## Open Items / Next Steps
 
-1. Continue Week 02 Lesson 02: clarify liveness vs readiness vs performance/overload signals, and how health checks affect backend eligibility.
-2. Use a focused, directly relevant reference for each substantial **Learn now** topic: link to the exact section where possible, name the heading, specify what to read/skip, objective, and estimated time. Avoid broad pages or implementation-specific references unless they match the learning objective.
-3. Continue Week 02 in the tuned sequence: reverse proxy → load balancing and health checks → API gateway → CDN → TLS termination → end-to-end URL shortener request journey → assessment.
-4. At lesson end, record learner's original answers, corrections, unresolved gaps, and a short next-session recall prompt.
-5. When URL Shortener implementation begins, start with a small FastAPI vertical slice only after the relevant design decisions are understood; keep code and project notes in the existing `projects/` structure.
-6. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
+1. Finish a short independent recall check for Week 02 Lesson 02; use the lesson's revision prompts and record which answers are independent vs prompted.
+2. Resume Week 02 Lesson 03 — API Gateway only after the learner is ready; the first discussion was paused before the learner answered the request-aggregation question.
+3. Use a focused, directly relevant reference for each substantial **Learn now** topic: link to the exact section where possible, name the heading, specify what to read/skip, objective, and estimated time. Avoid broad pages or implementation-specific references unless they match the learning objective.
+4. Continue the tuned Week 02 sequence: DNS → reverse proxy/load balancing/health checks → API gateway → CDN → TLS termination → end-to-end URL shortener request journey → assessment.
+5. At each lesson end, record learner's original answers, corrections, unresolved gaps, and a short next-session recall prompt.
+6. When URL Shortener implementation begins, start with a small FastAPI vertical slice only after the relevant design decisions are understood; keep code and project notes in the existing `projects/` structure.
+7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan before proceeding.
 
 ## Continuity Checklist for a New Chat
 
