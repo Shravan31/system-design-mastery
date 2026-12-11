@@ -1,6 +1,6 @@
 # Progress dashboard
 
-Update this file once a week. Use `[x]` when a deliverable is genuinely complete.
+Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 ## Overall
 
@@ -16,7 +16,7 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lesson 01 DNS assessment complete (8/10, READY WITH REVISION); Lesson 02 assessment pending |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01 and 02 are documented; lesson notes and the assessments directory are in place. Lesson 01 formal assessment complete (8/10, READY WITH REVISION); Lesson 02 formal assessment pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -56,6 +56,18 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 - Evidence: [DNS assessment and feedback](weeks/week-02/assessments/lesson-01-assessment.md)
 - Strengths: TTL migration reasoning; DNS vs load-balancer responsibilities; health-check lifecycle.
 - Revision: A vs AAAA records; exact recursive DNS hierarchy; stale DNS versus existing connections.
+
+## Week 02 documentation and assessment status
+
+- [x] Lesson 01 DNS notes documented.
+- [x] Lesson 02 Reverse Proxy, Load Balancing & Health Checks notes documented.
+- [x] Week 02 assessments directory and lesson assessment files created.
+- [x] Lesson 01 formal assessment completed and feedback recorded.
+- [ ] Lesson 02 formal assessment completed and feedback recorded.
+- [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
+- [ ] Week 02 weekly review saved and readiness recorded.
+
+**Next step:** Start with the short targeted DNS recall already specified in the [Week 02 tracker](weeks/week-02/README.md), then administer the formal Lesson 02 assessment. Do not recreate the lesson notes or assessment structure.
 
 ## Weekly review log
 
