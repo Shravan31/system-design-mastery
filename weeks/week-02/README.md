@@ -26,6 +26,17 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 | 06 | End-to-end request journey | Not started | Not started |
 | 07 | Week 02 assessment & review | Not started | Not started |
 
+## Next learning session — brief DNS recall
+
+Start the next session with a **5–10 minute checkpoint**, then proceed directly to the Lesson 02 formal assessment.
+
+Only revisit these DNS points:
+- A versus AAAA record purpose.
+- The root → TLD → authoritative nameserver referral chain.
+- Why users may still reach the old load balancer: stale DNS answers versus already-established connections.
+
+Use at most 2–3 prompts in one combined scenario. If the learner can explain the distinction, mark it reinforced and move on. If one point is still unclear, correct it briefly and use one fresh check; do not repeat the DNS lesson or delay Lesson 02. This is a small recall checkpoint, not another DNS lesson or assessment.
+
 ## Assessment directory
 
 The assessment files live in [assessments/](assessments/). A discussion check is formative learning evidence; it is not marked as a formal lesson assessment. Each lesson assessment is recorded only after the learner answers its questions and receives feedback.
