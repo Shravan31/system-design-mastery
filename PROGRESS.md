@@ -16,7 +16,7 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Lesson 02 notes](weeks/week-02/lesson-02-reverse-proxy-load-balancing.md); Lesson 02 discussion documented, Week 02 assessment pending |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lesson 01 DNS assessment complete (8/10, READY WITH REVISION); Lesson 02 assessment pending |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -48,6 +48,14 @@ Update this file once a week. Use `[x]` when a deliverable is genuinely complete
 - Review: [Week 01 Learning Review](weeks/week-01/weekly-review.md)
 - Readiness: READY WITH REVISION
 - Main revision priorities: code-length recalculation with headroom; atomic idempotency; replica lag/read-after-write; failure semantics and DB overload protection.
+
+## Latest lesson assessment
+
+- Week: 02 — Lesson 01 DNS
+- Result: 8/10 — READY WITH REVISION
+- Evidence: [DNS assessment and feedback](weeks/week-02/assessments/lesson-01-assessment.md)
+- Strengths: TTL migration reasoning; DNS vs load-balancer responsibilities; health-check lifecycle.
+- Revision: A vs AAAA records; exact recursive DNS hierarchy; stale DNS versus existing connections.
 
 ## Weekly review log
 
