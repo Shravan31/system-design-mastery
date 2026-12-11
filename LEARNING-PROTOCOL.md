@@ -51,9 +51,19 @@ Use this lightweight spaced-revision cycle:
 3. **After about one week:** use an unfamiliar scenario to test whether the learner can apply the concept, not just repeat its definition.
 4. **After about one month:** revisit important concepts in a mixed review that combines material from earlier lessons/weeks.
 
+### Keep revision lightweight — avoid learning loops
+
+- Revision is a small checkpoint inside the next planned learning session by default, not a separate lesson or a reason to stop course progression.
+- Start with **5–10 minutes** (usually 2–3 targeted prompts) for the highest-priority gaps only. Then continue with the next planned lesson or assessment in the same session.
+- Do not re-teach or re-assess an entire topic when the learner has already demonstrated sound understanding. Revisit only missed, uncertain, or high-impact details.
+- If the learner recalls a point correctly and can apply it, mark it as reinforced and move on. Do not keep testing it repeatedly for reassurance.
+- If a gap persists, give one concise explanation and one fresh application check; if still unclear, record it for a later prerequisite checkpoint rather than circling around it indefinitely.
+- Combine overlapping revision points into one scenario where possible. Avoid separate exercises for every small terminology error.
+- A revision item should have a clear purpose and exit condition: confirm recall, correct a misconception, or identify a prerequisite that genuinely blocks progress.
+- Do not let spaced revision expand the weekly workload automatically. When time is tight, replace passive rereading or low-value repetition rather than adding more work.
+
 Guidelines:
-- Aim for roughly **15–20 minutes per revision session**. Keep revision focused; do not reread entire lessons by default.
-- Prefer active recall, explanation from memory, small calculations, and scenario-based questions over passive rereading.
+- Use active recall, explanation from memory, small calculations, and scenario-based questions over passive rereading.
 - Give hints progressively rather than immediately supplying the answer. Record whether an answer was independent, partially prompted, or reached after substantial guidance.
 - Maintain a focused list of topics that need revision and revisit them in later lessons and assessments. Carry unresolved gaps across weeks instead of treating a completed week as permanent mastery.
 - Adjust revision frequency based on performance: revisit weak or forgotten topics sooner; space out concepts the learner can reliably recall and apply.
