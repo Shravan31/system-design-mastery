@@ -28,16 +28,15 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current week:** Week 02 — Request Path & Edge Components
-- **Current position:** Lessons 01 and 02 have been discussed and documented; both formal lesson assessments are still pending.
-- **Next planned work:** Administer Lesson 01 DNS assessment, then Lesson 02 Reverse Proxy / Load Balancing assessment. Do not resume Lesson 03 API Gateway until both are recorded and any required revision is addressed.
+- **Current position:** Lesson 01 DNS discussion and formal assessment complete; Lesson 02 reverse proxy/load balancing/health-check discussion complete, formal assessment pending.
+- **Next planned work:** Administer Lesson 02 Reverse Proxy / Load Balancing assessment. Then continue with API Gateway (Lesson 03) only after recording the Lesson 02 result and addressing any required revision.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
-- **Lesson 01 assessment:** [DNS assessment — pending](weeks/week-02/assessments/lesson-01-assessment.md)
+- **Lesson 01 assessment:** [DNS assessment — complete](weeks/week-02/assessments/lesson-01-assessment.md)
 - **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md)
 - **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — pending](weeks/week-02/assessments/lesson-02-assessment.md)
-- **Assessment distinction:** Formative questions during teaching do not count as formal lesson assessments. Keep assessment status pending until answered and reviewed.
+- **Assessment distinction:** Formative questions during teaching do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
 
@@ -55,20 +54,23 @@ An earlier assessment was approximately 7.4/10. Treat this as a directional asse
 
 ### Week 02 — DNS
 
-The learner understands:
-- DNS resolves a domain name to an IP address using cached results or recursive resolution.
-- DNS is hierarchical/distributed (root, TLD, authoritative DNS).
-- TTL controls how long DNS answers may be cached; lowering TTL ahead of a planned migration can reduce stale-cache duration.
-- After DNS resolution, a typical HTTPS connection proceeds through transport setup and TLS before the HTTP request (with protocol-specific differences such as HTTP/3 over QUIC).
-- HTTPS/TLS protects application data in transit; destination IP remains visible for network routing.
+Formal assessment completed: **8/10 — READY WITH REVISION**. Detailed answers and feedback: [Lesson 01 assessment](weeks/week-02/assessments/lesson-01-assessment.md).
 
-### Week 02 — DNS
+Demonstrated:
+- Understands cached DNS answers and the broad recursive resolution process.
+- Correctly explains TTL reduction before migration and why the previous TTL must expire first.
+- Understands that ordinary DNS resolution does not establish backend application health.
+- Correctly explains health-check thresholds removing and reintroducing a backend.
+- Recognises that migration cannot assume every client switches simultaneously.
 
-Detailed lesson notes: [Lesson 01](weeks/week-02/lessons/01-dns.md). The lesson was discussed, but the formal assessment remains pending.
+Revision priorities:
+- A records map hostnames to IPv4; AAAA records map hostnames to IPv6. They do not represent application roles or access permissions.
+- Resolver hierarchy: root → TLD → authoritative nameserver; recursive resolver performs the lookup process and caches the answer.
+- Distinguish stale DNS answers from existing connections that remain open to the old load balancer.
 
 ### Week 02 — Reverse Proxy / Load Balancing / Health Checks
 
-Detailed lesson notes: [Lesson 02](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md). The lesson was discussed, but the formal assessment remains pending.
+Detailed lesson notes: [Lesson 02](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md). Discussion completed; formal assessment pending.
 
 The learner understands:
 - The application server owns application business logic and produces the response.
@@ -83,9 +85,9 @@ Latest learner answer: If a server's database connection pool is exhausted and D
 
 ## Open Items / Next Steps
 
-1. Administer and document the Week 02 Lesson 01 DNS assessment; it has not yet been taken.
-2. Administer and document the Week 02 Lesson 02 Reverse Proxy / Load Balancing assessment; formative checks during teaching are not a substitute.
-3. Only after both lesson assessments, resume Lesson 03 API Gateway; its introductory discussion was paused before the learner's response.
+1. Administer and document the Week 02 Lesson 02 Reverse Proxy / Load Balancing assessment.
+2. After Lesson 02 assessment, resume Lesson 03 API Gateway; its introductory discussion was paused before the learner's response.
+3. Schedule a 15–20 minute DNS recall in 2–3 days, especially A vs AAAA, resolver hierarchy, and stale DNS versus existing connections.
 4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
 5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
 6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
