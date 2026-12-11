@@ -18,7 +18,7 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 
 | Lesson | Topic | Discussion / notes | Assessment |
 |---|---|---|---|
-| 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Pending |
+| 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Complete (8/10, READY WITH REVISION) |
 | 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Pending |
 | 03 | API Gateway | Introduced; paused before learner response | Not started |
 | 04 | CDN | Not started | Not started |
@@ -28,7 +28,7 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 
 ## Assessment directory
 
-The assessment files live in [assessments/](assessments/). A discussion check is formative learning evidence; it is not marked as a formal lesson assessment. Each lesson assessment is recorded only after the learner answers its questions.
+The assessment files live in [assessments/](assessments/). A discussion check is formative learning evidence; it is not marked as a formal lesson assessment. Each lesson assessment is recorded only after the learner answers its questions and receives feedback.
 
 ## Week 01 retention checks
 
