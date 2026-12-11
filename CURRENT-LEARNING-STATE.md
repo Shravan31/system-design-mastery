@@ -1,6 +1,6 @@
 # Current Learning State
 
-> Purpose: A compact handover document for continuing the course across ChatGPT conversations. GitHub is the course record; individual chats are temporary working sessions.
+> Purpose: A compact handover document for continuing the course across chat windows. GitHub is the course record; individual chats are temporary working sessions.
 >
 > **Maintenance rule:** Update this file at the end of each lesson or assessment. Keep it concise and link to detailed lesson notes rather than duplicating them.
 
@@ -11,7 +11,8 @@
 - **Baseline:** 24-week roadmap. The roadmap is a guide, not a rigid sequence; adapt depth, order, exercises, and time based on demonstrated understanding while preserving core outcomes.
 - **Learning style:** Balanced, conversation-first, practical, selected free references, diagrams where useful, honest feedback, active recall and revision.
 - **Available time:** Approximately 8–10 hours/week; avoid overloading the learner with parallel tracks.
-- **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and detailed lesson notes.
+- **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and lesson/assessment documents.
+- **Revision guardrail:** Keep recall checkpoints short and embedded in the next planned session. Revisit only demonstrated gaps; don't repeat whole lessons or delay progression when the learner can explain/apply the concept.
 
 ## Practical Project Plan
 
@@ -28,15 +29,15 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lesson 01 DNS discussion and formal assessment complete; Lesson 02 reverse proxy/load balancing/health-check discussion complete, formal assessment pending.
-- **Next planned work:** Administer Lesson 02 Reverse Proxy / Load Balancing assessment. Then continue with API Gateway (Lesson 03) only after recording the Lesson 02 result and addressing any required revision.
+- **Current position:** Lesson 01 DNS discussion and formal assessment complete; Lesson 02 reverse proxy/load-balancing/health-check discussion complete, formal assessment pending.
+- **Next session plan:** Begin with a 5–10 minute targeted DNS recall (A vs AAAA, resolver referral chain, stale DNS versus existing connections), using no more than 2–3 prompts. Then proceed directly to the Lesson 02 formal assessment. Do not repeat the DNS lesson or create a separate revision session.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
 - **Lesson 01 assessment:** [DNS assessment — complete](weeks/week-02/assessments/lesson-01-assessment.md)
 - **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md)
 - **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — pending](weeks/week-02/assessments/lesson-02-assessment.md)
-- **Assessment distinction:** Formative questions during teaching do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
+- **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
 
@@ -85,9 +86,9 @@ Latest learner answer: If a server's database connection pool is exhausted and D
 
 ## Open Items / Next Steps
 
-1. Administer and document the Week 02 Lesson 02 Reverse Proxy / Load Balancing assessment.
+1. In the next session, do a 5–10 minute DNS recall checkpoint (maximum 2–3 targeted prompts), then continue with the Lesson 02 formal assessment.
 2. After Lesson 02 assessment, resume Lesson 03 API Gateway; its introductory discussion was paused before the learner's response.
-3. Schedule a 15–20 minute DNS recall in 2–3 days, especially A vs AAAA, resolver hierarchy, and stale DNS versus existing connections.
+3. Schedule later revision only for gaps that remain after the checkpoint; do not repeatedly revisit concepts already recalled and applied.
 4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
 5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
 6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
