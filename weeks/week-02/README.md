@@ -19,23 +19,18 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 | Lesson | Topic | Discussion / notes | Assessment |
 |---|---|---|---|
 | 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Complete (8/10, READY WITH REVISION) |
-| 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Pending |
+| 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Complete (9/10, READY WITH REVISION) |
 | 03 | API Gateway | Introduced; paused before learner response | Not started |
 | 04 | CDN | Not started | Not started |
 | 05 | TLS termination | Not started | Not started |
 | 06 | End-to-end request journey | Not started | Not started |
 | 07 | Week 02 assessment & review | Not started | Not started |
 
-## Next learning session — brief DNS recall
+## Session checkpoint — completed
 
-Start the next session with a **5–10 minute checkpoint**, then proceed directly to the Lesson 02 formal assessment.
+The targeted DNS recall was completed. The learner correctly identified stale DNS caching across resolver/client layers and, after feedback, reinforced the distinction between future DNS resolutions and already-established TCP connections.
 
-Only revisit these DNS points:
-- A versus AAAA record purpose.
-- The root → TLD → authoritative nameserver referral chain.
-- Why users may still reach the old load balancer: stale DNS answers versus already-established connections.
-
-Use at most 2–3 prompts in one combined scenario. If the learner can explain the distinction, mark it reinforced and move on. If one point is still unclear, correct it briefly and use one fresh check; do not repeat the DNS lesson or delay Lesson 02. This is a small recall checkpoint, not another DNS lesson or assessment.
+The Lesson 02 conversational assessment is now complete (9/10, READY WITH REVISION). Carry forward only two short recall points—Least Connections and readiness-check sensitivity—then proceed to Lesson 03: API Gateway. Do not repeat the DNS or Lesson 02 lessons.
 
 ## Assessment directory
 
@@ -103,7 +98,7 @@ The lesson discussion will identify a specific section or visual when external r
 
 ## Assessment prompts
 
-The final assessment will include questions such as:
+The Week 02 end-of-week assessment will include questions such as:
 - How does a browser discover where to send a request for a domain?
 - What is the difference between a reverse proxy and a load balancer? Can one component perform both roles?
 - How does a load balancer know an application instance is unhealthy?
