@@ -10,7 +10,7 @@
 - **Goal:** Build practical system-design skills for product-company interviews and long-term engineering growth.
 - **Baseline:** 24-week roadmap. The roadmap is a guide, not a rigid sequence; adapt depth, order, exercises, and time based on demonstrated understanding while preserving core outcomes.
 - **Learning style:** Balanced, conversation-first, practical, selected free references, diagrams where useful, honest feedback, active recall and revision.
-- **Available time:** Approximately 8–10 hours/week; avoid overloading the learner with parallel tracks.
+- **Available time:** Plan around approximately 5–7 hours/week unless the learner updates this; avoid overloading the learner with parallel tracks.
 - **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and lesson/assessment documents.
 - **Revision guardrail:** Keep recall checkpoints short and embedded in the next planned session. Revisit only demonstrated gaps; don't repeat whole lessons or delay progression when the learner can explain/apply the concept.
 
@@ -29,14 +29,14 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lesson 01 DNS discussion and formal assessment complete; Lesson 02 reverse proxy/load-balancing/health-check discussion complete, formal assessment pending.
-- **Next session plan:** Begin with a 5–10 minute targeted DNS recall (A vs AAAA, resolver referral chain, stale DNS versus existing connections), using no more than 2–3 prompts. Then proceed directly to the Lesson 02 formal assessment. Do not repeat the DNS lesson or create a separate revision session.
+- **Current position:** Week 02 Lesson 01 DNS and Lesson 02 Reverse Proxy / Load Balancing / Health Checks discussions and assessments are complete. Next: Lesson 03 API Gateway.
+- **Next session plan:** Begin Lesson 03 with two brief recall prompts: what Least Connections measures, and why overly sensitive readiness checks can cause flapping/cascading removal. Then continue the API Gateway discussion. DNS recall and the Lesson 02 assessment are already complete; do not repeat those lessons.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
 - **Lesson 01 assessment:** [DNS assessment — complete](weeks/week-02/assessments/lesson-01-assessment.md)
 - **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md)
-- **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — pending](weeks/week-02/assessments/lesson-02-assessment.md)
+- **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — complete (9/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-02-assessment.md)
 - **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
@@ -71,7 +71,7 @@ Revision priorities:
 
 ### Week 02 — Reverse Proxy / Load Balancing / Health Checks
 
-Detailed lesson notes: [Lesson 02](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md). Discussion completed; formal assessment pending.
+Detailed lesson notes: [Lesson 02](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md). Discussion and assessment complete: **9/10 — READY WITH REVISION**. Full original answers and feedback: [Lesson 02 assessment](weeks/week-02/assessments/lesson-02-assessment.md).
 
 The learner understands:
 - The application server owns application business logic and produces the response.
@@ -82,17 +82,25 @@ The learner understands:
 - CPU utilisation is a useful overload signal but should not be the only health signal.
 - A server can be process-alive yet unable to serve requests; an application readiness check is more meaningful for determining whether it should receive traffic.
 
-Latest learner answer: If a server's database connection pool is exhausted and DB-dependent API calls fail, the server is unhealthy for serving that workload even if CPU and memory are low and the process is running. Readiness checks can detect this more effectively than process-alive checks, but must avoid overly aggressive dependency checks that remove all instances during transient failures.
+Assessment evidence: The learner correctly distinguished reverse proxy from load balancing; applied readiness checks to DB-pool exhaustion; reasoned that shared DB failure should produce controlled unavailability during failover; distinguished monitoring from health checks; selected Weighted Round Robin for unequal capacities; identified NAT-induced IP Hash skew; and combined health, capacity, and monitoring in a final scenario.
+
+Refinements to carry forward: autoscaling/orchestration usually creates and removes instances while the load balancer manages eligible backends; Least Connections counts active connections (not CPU or total historical traffic); overly sensitive readiness checks can cause flapping or cascading removal. These last two points were not directly tested as standalone questions and should receive only a brief recall check.
 
 ## Open Items / Next Steps
 
-1. In the next session, do a 5–10 minute DNS recall checkpoint (maximum 2–3 targeted prompts), then continue with the Lesson 02 formal assessment.
-2. After Lesson 02 assessment, resume Lesson 03 API Gateway; its introductory discussion was paused before the learner's response.
-3. Schedule later revision only for gaps that remain after the checkpoint; do not repeatedly revisit concepts already recalled and applied.
+1. Continue with Lesson 03 — API Gateway. Start with brief recall of Least Connections and readiness-check sensitivity; do not repeat DNS or Lesson 02.
+2. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
+3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
 4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
 5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
 6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
 7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan.
+
+## Latest session record
+
+- DNS migration recall: learner identified stale DNS caches across resolver/client/browser layers; feedback added the key distinction that already-established TCP connections can continue reaching the old load balancer because DNS changes affect future resolutions.
+- Lesson 02 assessment: complete, 9/10 — READY WITH REVISION. Assessment answers and detailed feedback are recorded in the linked assessment file.
+- GitHub records updated after the session: `weeks/week-02/assessments/lesson-02-assessment.md`, `weeks/week-02/README.md`, and `PROGRESS.md`. This handover file is now being synchronized with those records.
 
 ## Continuity Checklist for a New Chat
 
