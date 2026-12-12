@@ -20,7 +20,7 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 |---|---|---|---|
 | 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Complete (8/10, READY WITH REVISION) |
 | 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Complete (9/10, READY WITH REVISION) |
-| 03 | API Gateway | Introduced; paused before learner response | Not started |
+| 03 | API Gateway | Introduction started; continue interactive discussion | Not started |
 | 04 | CDN | Not started | Not started |
 | 05 | TLS termination | Not started | Not started |
 | 06 | End-to-end request journey | Not started | Not started |
