@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01 and 02 are documented; lesson notes and the assessments directory are in place. Lesson 01 formal assessment complete (8/10, READY WITH REVISION); Lesson 02 assessment complete (9/10, READY WITH REVISION). |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–03 discussions documented; formal assessments for Lessons 01 and 02 complete (8/10 and 9/10, both READY WITH REVISION). Lesson 03 formal assessment, practical deliverable, and weekly review remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -61,13 +61,15 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 - [x] Lesson 01 DNS notes documented.
 - [x] Lesson 02 Reverse Proxy, Load Balancing & Health Checks notes documented.
+- [x] Lesson 03 API Gateway notes documented.
 - [x] Week 02 assessments directory and lesson assessment files created.
 - [x] Lesson 01 formal assessment completed and feedback recorded.
 - [x] Lesson 02 assessment completed and feedback recorded (9/10, READY WITH REVISION).
+- [ ] Lesson 03 formal assessment completed and feedback recorded.
 - [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Continue to Lesson 03 — API Gateway. Start with brief recall of Least Connections and readiness-check sensitivity, then move forward. DNS recall and Lesson 02 assessment are complete; do not repeat those lessons.
+**Next step:** Start Lesson 04 — CDN. Complete Lesson 03's formal assessment at the planned checkpoint; don't repeat the lesson discussion.
 
 ## Weekly review log
 
