@@ -41,6 +41,42 @@ Before starting each new week:
 - Keep the original roadmap available as the reference baseline. The tuned weekly plan is the delivery plan for that week, not a replacement for the 24-week roadmap.
 - Make the learner part of the decision: present the proposed changes and reasoning before starting the week, and invite correction if the plan conflicts with their goals or available time.
 
+## Project-alongside-course workflow — applies throughout all 24 weeks
+
+The project portfolio in [projects/README.md](projects/README.md) is the source of truth for which projects we build, their intended learning milestones, default stack, and project workflow. This section makes project-based implementation a standing part of the learning protocol—not something postponed until all 24 weeks of theory are complete.
+
+### Core rules
+
+- **Build while learning:** Implement projects progressively alongside the relevant course weeks. Do not wait until the end of the 24-week course to begin coding.
+- **Keep the URL Shortener as the active flagship:** Start from the existing Week 01 design and evolve it incrementally as the relevant Week 02 and later concepts are taught.
+- **Introduce other projects when their concepts arrive:** Use the project portfolio to bring in Notification Service, Chat Application, News Feed, Video Platform, Ride Booking, LLD exercises, and Payment System at the appropriate roadmap milestones. Do not start every project at once or force a project before its prerequisites have been taught.
+- **Tie each implementation milestone to learning:** Before coding, identify which current or previously learned design concept the milestone demonstrates. Explain the reason for the design choice before asking the learner to implement it.
+- **Use small vertical slices:** Prefer a working, testable increment over a large unfinished implementation. Add complexity only when the course reaches the concept that justifies it.
+- **The learner owns the implementation:** The learner makes key design decisions and writes the core code. Coach through explanations, questions, focused examples, code review, and troubleshooting. Avoid giving a complete copy-paste implementation unless explicitly requested.
+- **Keep design and implementation connected:** Update requirements, API contracts, data models, diagrams, tests, and trade-offs as the implementation evolves. Record why a design decision changed.
+- **Test what is built:** Add appropriate unit/integration tests and targeted failure or load experiments as the milestone warrants. Do not introduce elaborate infrastructure just to imitate production.
+- **Keep the course primary:** Use the portfolio's flexible starting balance of roughly 60% concepts/design, 30% implementation, and 10% revision as a guide, not a rigid quota. Adjust it to weekly difficulty and available time; never let implementation derail essential course coverage or sustainable progress.
+
+### Project milestone loop
+
+For each meaningful project milestone, follow the portfolio workflow:
+
+1. **Connect:** State the course concept and project requirement this milestone applies.
+2. **Design:** Agree on requirements, assumptions, API/data changes, architecture, flow, and trade-offs.
+3. **Implement:** Break work into small tasks; learner writes the core code with coaching.
+4. **Test:** Verify expected behaviour and add relevant failure, integration, or performance tests.
+5. **Review and document:** Review code and design together; record implementation notes, test results, decisions, and remaining work in the existing project documentation.
+6. **Carry forward:** Identify what is deliberately deferred until a later course topic. Revisit it when that topic is taught.
+
+### Planning and tracking across the 24 weeks
+
+- At the start of each week, check the roadmap and [projects/README.md](projects/README.md) to identify the active project(s) and any milestone that naturally fits that week's concepts.
+- Add a project milestone to the weekly plan only when it reinforces the week's objectives and fits the available time. If no implementation milestone is appropriate, use a design exercise, code review, or small experiment instead.
+- At the end of each week, include project progress in the weekly review: what was designed, implemented, tested, learned, and deferred. Do not count a project as complete merely because its design document exists.
+- Update the relevant project README/docs and the weekly progress record after meaningful milestones. Preserve existing project directories and evolve their documents; do not create duplicate project structures.
+- Reassess project scope and sequencing during weekly planning. The project portfolio is the baseline; adjust timing or milestone size transparently when learning evidence or workload warrants it.
+- Project completion is based on the portfolio's useful learning deliverables and working milestones, not production-scale completeness.
+
 ## Revision and retention workflow
 
 The goal is not just to understand a concept during a conversation, but to recall and apply it independently later. Forgetting some details is normal; use structured retrieval and targeted revision to strengthen retention.
