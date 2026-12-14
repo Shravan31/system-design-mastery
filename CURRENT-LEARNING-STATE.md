@@ -29,14 +29,15 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Week 02 Lesson 01 DNS and Lesson 02 Reverse Proxy / Load Balancing / Health Checks discussions and assessments are complete. Next: Lesson 03 API Gateway.
-- **Next session plan:** Begin Lesson 03 with two brief recall prompts: what Least Connections measures, and why overly sensitive readiness checks can cause flapping/cascading removal. Then continue the API Gateway discussion. DNS recall and the Lesson 02 assessment are already complete; do not repeat those lessons.
+- **Current position:** Lessons 01 DNS, 02 Reverse Proxy / Load Balancing / Health Checks, and 03 API Gateway discussions are complete. Lesson 03 notes are documented; its formal assessment is pending.
+- **Next session plan:** Start Lesson 04 — CDN with a brief transition from the request-path architecture. Do not repeat DNS, Lesson 02, or the API Gateway discussion. Complete the Lesson 03 formal assessment at an appropriate checkpoint if the week plan requires it.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
 - **Lesson 01 assessment:** [DNS assessment — complete](weeks/week-02/assessments/lesson-01-assessment.md)
 - **Lesson 02 notes:** [Reverse Proxy, Load Balancing & Health Checks](weeks/week-02/lessons/02-reverse-proxy-load-balancing-health-checks.md)
 - **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — complete (9/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-02-assessment.md)
+- **Lesson 03 notes:** [API Gateway](weeks/week-02/lessons/03-api-gateway.md)
 - **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
@@ -84,23 +85,43 @@ The learner understands:
 
 Assessment evidence: The learner correctly distinguished reverse proxy from load balancing; applied readiness checks to DB-pool exhaustion; reasoned that shared DB failure should produce controlled unavailability during failover; distinguished monitoring from health checks; selected Weighted Round Robin for unequal capacities; identified NAT-induced IP Hash skew; and combined health, capacity, and monitoring in a final scenario.
 
-Refinements to carry forward: autoscaling/orchestration usually creates and removes instances while the load balancer manages eligible backends; Least Connections counts active connections (not CPU or total historical traffic); overly sensitive readiness checks can cause flapping or cascading removal. These last two points were not directly tested as standalone questions and should receive only a brief recall check.
+Refinements to carry forward: autoscaling/orchestration usually creates and removes instances while the load balancer manages eligible backends; Least Connections counts active connections (not CPU or total historical traffic); overly sensitive readiness checks can cause flapping or cascading removal. These last two points were reinforced through short recall before Lesson 03.
+
+### Week 02 — API Gateway
+
+Discussion and notes complete: [Lesson 03 — API Gateway](weeks/week-02/lessons/03-api-gateway.md). Formal assessment is pending.
+
+Demonstrated:
+- Correctly assigned short-code generation and persistence to the URL Service, not the gateway.
+- Identified a single gateway instance as a potential SPOF and proposed multiple instances.
+- Recognised that an overloaded gateway should shed/divert traffic before it crashes, provided another instance has capacity.
+- Understood that load balancers can operate at different layers and that an API Gateway can distribute requests across backend service instances; a separate internal LB is not automatically required.
+- Correctly judged that a small monolith with one backend service may not need an API Gateway.
+- Chose fail-closed behaviour for protected endpoints when the authentication service is unavailable, with 503 as an appropriate response.
+- Identified direct client-to-service coupling, client complexity, service endpoint/migration concerns, and duplicated cross-cutting concerns as disadvantages of exposing many services directly.
+
+Refinements:
+- Service discovery/DNS can hide changing instance IPs, so client coupling is not always literal IP management; clients can still be coupled to service APIs and endpoints.
+- Gateway authentication does not eliminate backend authorization or service-to-service security needs.
+- An API Gateway is commonly an API-aware reverse proxy; its actual load-balancing capabilities depend on implementation.
+- More traffic alone does not justify microservices or an API Gateway; a monolith can scale horizontally.
 
 ## Open Items / Next Steps
 
-1. Continue with Lesson 03 — API Gateway. Start with brief recall of Least Connections and readiness-check sensitivity; do not repeat DNS or Lesson 02.
-2. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
-3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
-4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
-5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
-6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
-7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan.
+1. Start Lesson 04 — CDN; avoid repeating completed discussions.
+2. Complete the Lesson 03 formal assessment at the planned checkpoint.
+3. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
+4. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
+5. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
+6. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
+7. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
+8. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan.
 
 ## Latest session record
 
-- DNS migration recall: learner identified stale DNS caches across resolver/client/browser layers; feedback added the key distinction that already-established TCP connections can continue reaching the old load balancer because DNS changes affect future resolutions.
-- Lesson 02 assessment: complete, 9/10 — READY WITH REVISION. Assessment answers and detailed feedback are recorded in the linked assessment file.
-- GitHub records updated after the session: `weeks/week-02/assessments/lesson-02-assessment.md`, `weeks/week-02/README.md`, and `PROGRESS.md`. This handover file is now being synchronized with those records.
+- Lesson 03 API Gateway discussion completed. The learner reasoned through gateway purpose, separation of business logic, gateway high availability, layered load balancing, fail-closed authentication behaviour, and direct client-to-service trade-offs.
+- Lesson 03 notes added. Formal assessment remains pending.
+- Week 02 practical request-path deliverable and weekly review remain pending.
 
 ## Continuity Checklist for a New Chat
 
