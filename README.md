@@ -2,9 +2,11 @@
 
 A 24-week, completely free learning workspace for an intermediate software engineer preparing for product-company interviews, with a longer-term goal of growing toward senior engineer / software architect responsibilities.
 
-## Learning protocol
+## Learning protocol and new-chat continuity
 
-See [`LEARNING-PROTOCOL.md`](LEARNING-PROTOCOL.md) for our persistent teaching approach, assessments, weekly feedback scorecard, readiness decisions, and chat-window continuity. Read it at the start of a new chat to resume the learning journey consistently.
+See [`LEARNING-PROTOCOL.md`](LEARNING-PROTOCOL.md) for the persistent teaching approach, assessments, weekly feedback scorecard, readiness decisions, and project workflow.
+
+When starting a new chat, read [`CURRENT-LEARNING-STATE.md`](CURRENT-LEARNING-STATE.md) first to find the exact resume point, then read `LEARNING-PROTOCOL.md` for how to continue. Follow the ordered continuity checklist in the protocol; it identifies the roadmap, progress tracker, current week's materials, and project documents to consult without rereading the entire repository.
 
 ## How to use this repository
 
