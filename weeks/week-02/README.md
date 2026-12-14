@@ -20,7 +20,7 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 |---|---|---|---|
 | 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Complete (8/10, READY WITH REVISION) |
 | 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Complete (9/10, READY WITH REVISION) |
-| 03 | API Gateway | Introduction started; continue interactive discussion | Not started |
+| 03 | [API Gateway](lessons/03-api-gateway.md) | Discussion complete; notes documented | Formal assessment pending |
 | 04 | CDN | Not started | Not started |
 | 05 | TLS termination | Not started | Not started |
 | 06 | End-to-end request journey | Not started | Not started |
@@ -30,7 +30,9 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 
 The targeted DNS recall was completed. The learner correctly identified stale DNS caching across resolver/client layers and, after feedback, reinforced the distinction between future DNS resolutions and already-established TCP connections.
 
-The Lesson 02 conversational assessment is now complete (9/10, READY WITH REVISION). Carry forward only two short recall points—Least Connections and readiness-check sensitivity—then proceed to Lesson 03: API Gateway. Do not repeat the DNS or Lesson 02 lessons.
+The Lesson 02 conversational assessment is complete (9/10, READY WITH REVISION). The brief recall gaps—Least Connections and readiness-check sensitivity—were revisited before Lesson 03.
+
+Lesson 03 API Gateway discussion is complete and documented. Its formal assessment remains pending; do not mark the lesson formally assessed until that assessment is completed.
 
 ## Assessment directory
 
