@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–03 discussions documented; formal assessments for Lessons 01 and 02 complete (8/10 and 9/10, both READY WITH REVISION). Lesson 03 formal assessment, practical deliverable, and weekly review remain pending. |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–03 discussions and notes documented; formal assessments complete (8/10, 9/10, 8.5/10; all READY WITH REVISION). Practical deliverable and weekly review remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -51,11 +51,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 ## Latest lesson assessment
 
-- Week: 02 — Lesson 01 DNS
-- Result: 8/10 — READY WITH REVISION
-- Evidence: [DNS assessment and feedback](weeks/week-02/assessments/lesson-01-assessment.md)
-- Strengths: TTL migration reasoning; DNS vs load-balancer responsibilities; health-check lifecycle.
-- Revision: A vs AAAA records; exact recursive DNS hierarchy; stale DNS versus existing connections.
+- Week: 02 — Lesson 03 API Gateway
+- Result: 8.5/10 — READY WITH REVISION
+- Evidence: [API Gateway assessment and feedback](weeks/week-02/assessments/lesson-03-assessment.md)
+- Strengths: Gateway HA and SPOF awareness; service isolation and shared-resource reasoning; idempotent retry handling; backend security boundaries; avoiding scaling the wrong component.
+- Refinement: circuit breakers/timeouts/overload signals; bottleneck diagnosis with distributed tracing; authentication vs authorization vs service identity.
 
 ## Week 02 documentation and assessment status
 
@@ -65,11 +65,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 - [x] Week 02 assessments directory and lesson assessment files created.
 - [x] Lesson 01 formal assessment completed and feedback recorded.
 - [x] Lesson 02 assessment completed and feedback recorded (9/10, READY WITH REVISION).
-- [ ] Lesson 03 formal assessment completed and feedback recorded.
+- [x] Lesson 03 formal assessment completed and feedback recorded (8.5/10, READY WITH REVISION).
 - [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Start Lesson 04 — CDN. Complete Lesson 03's formal assessment at the planned checkpoint; don't repeat the lesson discussion.
+**Next step:** Start Lesson 04 — CDN. The Lesson 03 formal assessment is complete; do not repeat its discussion.
 
 ## Weekly review log
 
