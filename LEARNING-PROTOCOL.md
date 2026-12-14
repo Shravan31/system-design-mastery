@@ -142,4 +142,17 @@ Scoring should be candid, not inflated to motivate. Scores are qualitative indic
 Save the weekly review in the repo (suggested path: `weeks/week-XX/weekly-review.md`) and update `PROGRESS.md` with summary/readiness. Chat feedback alone is not considered persistent documentation.
 
 ## Chat-window continuity
-When a new chat is opened for this learning project, check this protocol, the repo roadmap/progress, and the current week's README/lesson/assessment documents as needed. Continue from the recorded state rather than restarting or assuming lesson progress.
+
+The two handover documents have different jobs and must be read together:
+- [CURRENT-LEARNING-STATE.md](CURRENT-LEARNING-STATE.md) is the first stop for **where to resume**: current week/lesson, completed work, assessment outcomes, demonstrated understanding, open gaps, and next steps.
+- This `LEARNING-PROTOCOL.md` is the source of truth for **how to continue**: teaching approach, revision, assessment, project workflow, documentation, and weekly reviews.
+
+At the start of a new chat for this learning project, use this order:
+
+1. Read [CURRENT-LEARNING-STATE.md](CURRENT-LEARNING-STATE.md) first.
+2. Read this protocol to restore the learning and collaboration rules.
+3. Check `ROADMAP.md` and `PROGRESS.md` to confirm the overall plan and recorded progress.
+4. Read the current week's `README.md`, then only the relevant lesson notes and assessment files needed for the next step.
+5. Read [projects/README.md](projects/README.md) and the active project's existing documents when project work is relevant.
+
+Resume from the recorded state; do not restart completed lessons or ask the learner to repeat information already documented. If the handover documents conflict, identify the discrepancy and verify the relevant weekly evidence before proceeding. Keep this continuity check proportionate—do not reread every historical lesson or assessment when the current state and next task are clear.
