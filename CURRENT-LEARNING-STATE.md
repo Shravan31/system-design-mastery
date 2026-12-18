@@ -29,8 +29,8 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01 DNS, 02 Reverse Proxy / Load Balancing / Health Checks, and 03 API Gateway discussions, notes, and formal assessments are complete. Lesson 03 assessment: 8.5/10 — READY WITH REVISION.
-- **Next session plan:** Start Lesson 04 — CDN. Do not repeat DNS, Lesson 02, or the API Gateway discussion/assessment.
+- **Current position:** Lessons 01 DNS, 02 Reverse Proxy / Load Balancing / Health Checks, 03 API Gateway, and 04 CDN discussions, notes, and formal assessments are complete. Lesson 04 assessment: **8.5/10 — READY WITH REVISION**.
+- **Next session plan:** Start Lesson 05 — TLS termination. Keep the explanation grounded in the URL Shortener request path; do not jump into cryptographic internals.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -39,6 +39,8 @@
 - **Lesson 02 assessment:** [Reverse Proxy / Load Balancing assessment — complete (9/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-02-assessment.md)
 - **Lesson 03 notes:** [API Gateway](weeks/week-02/lessons/03-api-gateway.md)
 - **Lesson 03 assessment:** [API Gateway assessment — complete (8.5/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-03-assessment.md)
+- **Lesson 04 notes:** [CDN](weeks/week-02/lessons/04-cdn.md)
+- **Lesson 04 assessment:** [CDN assessment — complete (8.5/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-04-assessment.md)
 - **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
@@ -109,21 +111,40 @@ Refinements:
 - Separate authentication, authorization, and service identity; enforce authorization at service/resource boundaries.
 - A service can pass a health check and still fail or slow down during a particular request.
 
+## Week 02 — CDN
+
+Detailed notes: [Lesson 04 — CDN](weeks/week-02/lessons/04-cdn.md). Formal assessment complete: **8.5/10 — READY WITH REVISION**. Original answers and feedback: [Lesson 04 assessment](weeks/week-02/assessments/lesson-04-assessment.md).
+
+Demonstrated:
+- An edge can serve a cached object while the origin is unavailable, provided the object is still available and considered fresh (or stale serving is allowed).
+- Versioned asset URLs such as logo-v1.png and logo-v2.png use different cache keys. The CDN can fetch/cache v2 while older app versions continue requesting v1.
+- CDN is appropriate for reusable public static assets; Redis is appropriate for hot application data such as short-code mappings; the primary DB remains the source of truth.
+- Private user data must not be placed in a shared CDN cache. Refinement: Redis can still store user-specific data with proper key isolation and access controls.
+- CDN caching of popular redirects can reduce origin/app load and latency, but a changed destination may remain stale until TTL expiry or invalidation.
+- A short TTL reduces the stale-data window but does not guarantee immediate freshness.
+
+Revision priorities:
+- Be precise about freshness/availability conditions during origin failure.
+- Remember that versioned URLs create a new cache key; they do not purge old cached objects.
+- Distinguish shared CDN caching from private application-level caching.
+- Do not equate a short TTL with immediate consistency.
+
 ## Open Items / Next Steps
 
-1. Start Lesson 04 — CDN; avoid repeating completed discussions.
+1. Start Lesson 05 — TLS termination, keeping the explanation grounded in the URL Shortener request path and avoiding cryptographic internals at this stage.
 2. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
 3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
-4. Use a focused, directly relevant reference for each substantial **Learn now** topic: exact section, what to read/skip, objective, and estimated time.
+4. Use a focused, directly relevant reference for each substantial Learn now topic: exact section, what to read/skip, objective, and estimated time.
 5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
-6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing `projects/` structure.
+6. When URL Shortener implementation begins, start with a small FastAPI vertical slice after relevant design decisions are understood; use existing projects/ structure.
 7. Before Week 03, review performance and retention, compare against the 24-week roadmap, propose justified adjustments, and agree on the plan.
 
 ## Latest session record
 
-- Lesson 03 API Gateway formal assessment completed: **8.5/10 — READY WITH REVISION**.
-- Strongest areas: Gateway HA/SPOF awareness, service isolation, idempotent retries, backend security boundaries, and identifying the wrong component to scale.
-- Carry-forward refinements: resilience controls, database-aware scaling diagnosis, security terminology, and distributed tracing.
+- Lesson 04 CDN formal assessment completed: **8.5/10 — READY WITH REVISION**.
+- Strongest areas: versioned URLs, CDN vs Redis responsibilities, origin outage/cache reasoning, and redirect-cache trade-offs.
+- Carry-forward refinements: freshness conditions, Redis use for properly isolated user data, and the distinction between short TTL and immediate consistency.
+- Lesson 05 TLS termination is next. Keep it connected to the request path and teach incrementally.
 - Week 02 practical request-path deliverable and weekly review remain pending.
 
 ## Continuity Checklist for a New Chat
