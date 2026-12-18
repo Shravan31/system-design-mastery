@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–04 discussions and notes documented; formal assessments complete (8/10, 9/10, 8.5/10, 8.5/10; all READY WITH REVISION). Practical deliverable and weekly review remain pending. |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–05 documented and formally assessed (8/10, 9/10, 8.5/10, 8.5/10, 9.2/10; all READY WITH REVISION). End-to-end request-path deliverable and weekly review remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -51,11 +51,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 ## Latest lesson assessment
 
-- Week: 02 — Lesson 03 API Gateway
-- Result: 8.5/10 — READY WITH REVISION
-- Evidence: [API Gateway assessment and feedback](weeks/week-02/assessments/lesson-03-assessment.md)
-- Strengths: Gateway HA and SPOF awareness; service isolation and shared-resource reasoning; idempotent retry handling; backend security boundaries; avoiding scaling the wrong component.
-- Refinement: circuit breakers/timeouts/overload signals; bottleneck diagnosis with distributed tracing; authentication vs authorization vs service identity.
+- Week: 02 — Lesson 05 TLS Termination
+- Result: 9.2/10 — READY WITH REVISION
+- Evidence: [TLS termination assessment and feedback](weeks/week-02/assessments/lesson-05-assessment.md)
+- Strengths: TLS termination and certificate management; internal HTTP security risks; two independent TLS connections; backend certificate validation and availability; rolling renewal strategy.
+- Refinement: certificate validation verifies the TLS endpoint's identity, not application-request legitimacy; distinguish health checks from TLS validation; automate certificate lifecycle operations.
 
 ## Week 02 documentation and assessment status
 
@@ -66,10 +66,12 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 - [x] Lesson 01 formal assessment completed and feedback recorded.
 - [x] Lesson 02 assessment completed and feedback recorded (9/10, READY WITH REVISION).
 - [x] Lesson 03 formal assessment completed and feedback recorded (8.5/10, READY WITH REVISION).
+- [x] Lesson 04 CDN notes documented and formal assessment completed (8.5/10, READY WITH REVISION).
+- [x] Lesson 05 TLS termination notes documented and formal assessment completed (9.2/10, READY WITH REVISION).
 - [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Start Lesson 05 — TLS termination. Keep it grounded in the request path; do not jump into cryptographic internals.
+**Next step:** Lesson 06 — trace the end-to-end URL Shortener request journey. Week 02 remains in progress until the practical deliverable and weekly review are saved.
 
 ## Weekly review log
 
