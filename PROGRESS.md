@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–03 discussions and notes documented; formal assessments complete (8/10, 9/10, 8.5/10; all READY WITH REVISION). Practical deliverable and weekly review remain pending. |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–04 discussions and notes documented; formal assessments complete (8/10, 9/10, 8.5/10, 8.5/10; all READY WITH REVISION). Practical deliverable and weekly review remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -69,7 +69,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 - [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Start Lesson 04 — CDN. The Lesson 03 formal assessment is complete; do not repeat its discussion.
+**Next step:** Start Lesson 05 — TLS termination. Keep it grounded in the request path; do not jump into cryptographic internals.
 
 ## Weekly review log
 
