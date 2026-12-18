@@ -21,7 +21,7 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 | 01 | [DNS](lessons/01-dns.md) | Discussed; notes documented | [Assessment](assessments/lesson-01-assessment.md) — Complete (8/10, READY WITH REVISION) |
 | 02 | [Reverse Proxy, Load Balancing & Health Checks](lessons/02-reverse-proxy-load-balancing-health-checks.md) | Discussed; notes documented | [Assessment](assessments/lesson-02-assessment.md) — Complete (9/10, READY WITH REVISION) |
 | 03 | [API Gateway](lessons/03-api-gateway.md) | Discussed; notes documented | [Assessment](assessments/lesson-03-assessment.md) — Complete (8.5/10, READY WITH REVISION) |
-| 04 | CDN | Not started | Not started |
+| 04 | [CDN](lessons/04-cdn.md) | Discussed; notes documented | [Assessment](assessments/lesson-04-assessment.md) — Complete (8.5/10, READY WITH REVISION) |
 | 05 | TLS termination | Not started | Not started |
 | 06 | End-to-end request journey | Not started | Not started |
 | 07 | Week 02 assessment & review | Not started | Not started |
@@ -32,7 +32,7 @@ The targeted DNS recall was completed. The learner correctly identified stale DN
 
 The Lesson 02 conversational assessment is complete (9/10, READY WITH REVISION). The brief recall gaps—Least Connections and readiness-check sensitivity—were revisited before Lesson 03.
 
-Lesson 03 API Gateway discussion and formal assessment are complete. The learner scored 8.5/10 — READY WITH REVISION. The assessment records original answers, feedback, strengths, and refinements.
+Lesson 03 API Gateway discussion and formal assessment are complete. The learner scored 8.5/10 — READY WITH REVISION. The assessment records original answers, feedback, strengths, and refinements.\n\nLesson 04 CDN discussion, notes, and formal assessment are complete. The learner scored 8.5/10 — READY WITH REVISION. The assessment records original answers and feedback on edge cache freshness, versioned URLs, CDN vs Redis, and redirect caching trade-offs. The lesson was deliberately kept grounded in the URL Shortener; advanced cache-recovery patterns were not introduced.
 
 ## Assessment directory
 
