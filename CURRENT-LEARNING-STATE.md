@@ -29,8 +29,8 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01 DNS, 02 Reverse Proxy / Load Balancing / Health Checks, 03 API Gateway, and 04 CDN discussions, notes, and formal assessments are complete. Lesson 04 assessment: **8.5/10 — READY WITH REVISION**.
-- **Next session plan:** Start Lesson 05 — TLS termination. Keep the explanation grounded in the URL Shortener request path; do not jump into cryptographic internals.
+- **Current position:** Lessons 01–05 discussions, notes, and formal assessments are complete. Lesson 05 TLS termination assessment: **9.2/10 — READY WITH REVISION**.
+- **Next session plan:** Lesson 06 — end-to-end request journey. Build the full URL Shortener request path using the components learned in Week 02; keep it concrete and trace one request and response step by step.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -41,6 +41,8 @@
 - **Lesson 03 assessment:** [API Gateway assessment — complete (8.5/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-03-assessment.md)
 - **Lesson 04 notes:** [CDN](weeks/week-02/lessons/04-cdn.md)
 - **Lesson 04 assessment:** [CDN assessment — complete (8.5/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-04-assessment.md)
+- **Lesson 05 notes:** [TLS Termination](weeks/week-02/lessons/05-tls-termination.md)
+- **Lesson 05 assessment:** [TLS Termination assessment — complete (9.2/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-05-assessment.md)
 - **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
@@ -129,9 +131,26 @@ Revision priorities:
 - Distinguish shared CDN caching from private application-level caching.
 - Do not equate a short TTL with immediate consistency.
 
+## Week 02 — TLS Termination
+
+Detailed notes: [Lesson 05 — TLS Termination](weeks/week-02/lessons/05-tls-termination.md). Formal assessment complete: **9.2/10 — READY WITH REVISION**. Original answers and feedback: [Lesson 05 assessment](weeks/week-02/assessments/lesson-05-assessment.md).
+
+Demonstrated:
+- Understands TLS confidentiality, integrity, and authentication at a practical level.
+- Correctly explained public-facing TLS termination at the load balancer and centralized public certificate renewal.
+- Identified risks of internal HTTP on a private network, including traffic observation, token exposure, tampering, and lateral movement.
+- Understands that TLS re-encryption creates two independent TLS connections.
+- Correctly chose to reject an expired backend certificate and continue serving through other healthy backends.
+- Proposed a rolling replacement approach and recognized the need to monitor certificate expiry.
+
+Revision priorities:
+- Certificate validation checks the TLS endpoint/server identity; it does not establish whether an application request is genuine.
+- Distinguish backend health checks from TLS certificate validation.
+- Prefer automated certificate renewal, distribution, and expiry alerts where practical.
+
 ## Open Items / Next Steps
 
-1. Start Lesson 05 — TLS termination, keeping the explanation grounded in the URL Shortener request path and avoiding cryptographic internals at this stage.
+1. Start Lesson 06 — trace the end-to-end URL Shortener request journey, using the components covered in Lessons 01–05.
 2. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
 3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
 4. Use a focused, directly relevant reference for each substantial Learn now topic: exact section, what to read/skip, objective, and estimated time.
@@ -144,7 +163,10 @@ Revision priorities:
 - Lesson 04 CDN formal assessment completed: **8.5/10 — READY WITH REVISION**.
 - Strongest areas: versioned URLs, CDN vs Redis responsibilities, origin outage/cache reasoning, and redirect-cache trade-offs.
 - Carry-forward refinements: freshness conditions, Redis use for properly isolated user data, and the distinction between short TTL and immediate consistency.
-- Lesson 05 TLS termination is next. Keep it connected to the request path and teach incrementally.
+- Lesson 05 TLS termination formal assessment completed: **9.2/10 — READY WITH REVISION**; notes and original answers/feedback are documented.
+- Carry-forward refinements: certificate validation is about backend server identity; health checks and TLS validation are distinct; automate certificate lifecycle operations.
+- Lesson 06 end-to-end request journey is next. Trace the request and response incrementally.
+
 - Week 02 practical request-path deliverable and weekly review remain pending.
 
 ## Continuity Checklist for a New Chat
