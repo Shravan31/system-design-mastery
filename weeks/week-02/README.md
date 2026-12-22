@@ -23,8 +23,8 @@ We will use the Week 01 URL shortener as the running case study. The emphasis is
 | 03 | [API Gateway](lessons/03-api-gateway.md) | Discussed; notes documented | [Assessment](assessments/lesson-03-assessment.md) — Complete (8.5/10, READY WITH REVISION) |
 | 04 | [CDN](lessons/04-cdn.md) | Discussed; notes documented | [Assessment](assessments/lesson-04-assessment.md) — Complete (8.5/10, READY WITH REVISION) |
 | 05 | [TLS termination](lessons/05-tls-termination.md) | Discussed; notes documented | [Assessment](assessments/lesson-05-assessment.md) — Complete (9.2/10, READY WITH REVISION) |
-| 06 | End-to-end request journey | Not started | Not started |
-| 07 | Week 02 assessment & review | Not started | Not started |
+| 06 | [End-to-end request journey](lessons/06-end-to-end-request-journey.md) | Discussed; notes documented | [Assessment](assessments/lesson-06-assessment.md) — Complete (9.34/10, READY WITH MINOR REVISION) |
+| 07 | Week 02 assessment & review | Pending | Pending |
 
 ## Session checkpoint — completed
 
@@ -35,6 +35,14 @@ The Lesson 02 conversational assessment is complete (9/10, READY WITH REVISION).
 Lesson 03 API Gateway discussion and formal assessment are complete. The learner scored 8.5/10 — READY WITH REVISION. The assessment records original answers, feedback, strengths, and refinements.\n\nLesson 04 CDN discussion, notes, and formal assessment are complete. The learner scored 8.5/10 — READY WITH REVISION. The assessment records original answers and feedback on edge cache freshness, versioned URLs, CDN vs Redis, and redirect caching trade-offs. The lesson was deliberately kept grounded in the URL Shortener; advanced cache-recovery patterns were not introduced.
 
 Lesson 05 TLS termination discussion, notes, and formal assessment are complete. The learner scored 9.2/10 — READY WITH REVISION. The assessment records original answers and feedback on public TLS termination, internal HTTP risks, TLS re-encryption, backend certificate validation, availability, and certificate lifecycle operations.
+
+Lesson 06 end-to-end request journey discussion, notes, and formal assessment are complete. The learner scored 9.34/10 — READY WITH MINOR REVISION. The assessment records original answers and feedback on the complete request/response path, independent TLS connections, application failure/idempotency, replica lag, cache consistency, CDN staleness, and bottleneck diagnosis.
+
+## Lesson 06 assessment checkpoint
+
+The learner independently explained the complete browser-to-origin-to-browser flow, application server failure handling, read-after-write consistency, read-replica limitations, and freshness/performance trade-offs. The learner's hand-drawn architecture diagram was reviewed and discussed. The diagram still needs to be saved as the Week 02 practical deliverable with a short component-responsibility explanation and clear request/response/TLS boundaries.
+
+Week 02 remains in progress: Lesson 07/week review and the saved practical deliverable are still pending.
 
 ## Assessment directory
 
