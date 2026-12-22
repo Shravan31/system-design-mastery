@@ -8,6 +8,38 @@ Trace a URL Shortener request from the browser through DNS, TLS, CDN, Load Balan
 
 For `https://sho.rt/abc123`:
 
+```mermaid
+flowchart TD
+    B[Browser] -->|Resolve sho.rt| DNS[DNS Resolver]
+    DNS -->|CDN edge IP| B
+    B -->|TLS connection 1 + HTTPS request| CDN[CDN Edge]
+    CDN --> HIT{Fresh cache hit?}
+    HIT -->|Yes| CACHED[Return cached redirect response]
+    HIT -->|No: cache miss| ORIGIN[TLS connection 2 if HTTPS<br/>Forward to configured origin]
+    ORIGIN --> LB[Load Balancer]
+    LB --> HC{Healthy app instance available?}
+    HC -->|No| E503[503 Service Unavailable]
+    HC -->|Yes| APP[Application Server]
+    APP --> R[Check Redis]
+    R --> RHIT{Mapping in Redis?}
+    RHIT -->|Yes| MAP[Use cached mapping]
+    RHIT -->|No| DB[Query PostgreSQL primary]
+    DB --> FOUND{Mapping exists?}
+    FOUND -->|Yes| POP[Populate Redis]
+    POP --> MAP
+    FOUND -->|No| E404[404 Not Found]
+    DB -.->|Database unavailable| E503
+    MAP --> RESP[Generate 302 Found<br/>Location: destination URL]
+    CACHED --> BROWSER[Browser receives response]
+    RESP --> BACK[Return via LB and CDN]
+    E404 --> BACK
+    E503 --> BACK
+    BACK --> BROWSER
+    BROWSER -->|New request to Location| DEST[Destination website]
+```
+
+**TLS note:** Browser ↔ CDN is connection 1. CDN ↔ LB is connection 2 when origin HTTPS is enabled. LB ↔ application is connection 3 when backend TLS re-encryption is enabled. These connections are independent.
+
 1. The browser asks its configured DNS resolver to resolve the hostname `sho.rt`. DNS resolves the hostname, not the URL path `/abc123`.
 2. DNS returns the configured CDN edge address (in this architecture).
 3. The browser establishes the transport connection and performs TLS with the CDN. The browser then sends the HTTP request inside that encrypted connection.
