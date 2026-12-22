@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–05 documented and formally assessed (8/10, 9/10, 8.5/10, 8.5/10, 9.2/10; all READY WITH REVISION). End-to-end request-path deliverable and weekly review remain pending. |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–06 documented and formally assessed (8/10, 9/10, 8.5/10, 8.5/10, 9.2/10, 9.34/10; Lesson 06 READY WITH MINOR REVISION). Practical request-path deliverable and weekly review remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -51,11 +51,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 ## Latest lesson assessment
 
-- Week: 02 — Lesson 05 TLS Termination
-- Result: 9.2/10 — READY WITH REVISION
-- Evidence: [TLS termination assessment and feedback](weeks/week-02/assessments/lesson-05-assessment.md)
-- Strengths: TLS termination and certificate management; internal HTTP security risks; two independent TLS connections; backend certificate validation and availability; rolling renewal strategy.
-- Refinement: certificate validation verifies the TLS endpoint's identity, not application-request legitimacy; distinguish health checks from TLS validation; automate certificate lifecycle operations.
+- Week: 02 — Lesson 06 End-to-End Request Journey
+- Result: 9.34/10 — READY WITH MINOR REVISION
+- Evidence: [Lesson 06 assessment and feedback](weeks/week-02/assessments/lesson-06-assessment.md)
+- Strengths: end-to-end request/response tracing; TLS boundaries; stateless failure handling and idempotency; replica lag/read-after-write; cache/CDN freshness; evidence-based scaling.
+- Refinement: TLS client/server roles; 404 vs 503; CDN invalidation independent of Redis; cache update races.
 
 ## Week 02 documentation and assessment status
 
@@ -68,10 +68,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 - [x] Lesson 03 formal assessment completed and feedback recorded (8.5/10, READY WITH REVISION).
 - [x] Lesson 04 CDN notes documented and formal assessment completed (8.5/10, READY WITH REVISION).
 - [x] Lesson 05 TLS termination notes documented and formal assessment completed (9.2/10, READY WITH REVISION).
+- [x] Lesson 06 end-to-end request journey notes documented and formal assessment completed (9.34/10, READY WITH MINOR REVISION).
 - [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Lesson 06 — trace the end-to-end URL Shortener request journey. Week 02 remains in progress until the practical deliverable and weekly review are saved.
+**Next step:** Complete the Week 02 architecture diagram/explanation and Lesson 07/week review. Week 02 remains in progress until the practical deliverable and weekly review are saved.
 
 ## Weekly review log
 
