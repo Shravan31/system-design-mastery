@@ -1,0 +1,106 @@
+# Lesson 06 — End-to-End Request Journey
+
+## Goal
+
+Trace a URL Shortener request from the browser through DNS, TLS, CDN, Load Balancer, application servers, Redis and PostgreSQL, then trace the redirect response back. Understand the responsibilities and boundaries between components rather than treating the architecture as a mandatory stack.
+
+## 1. Request journey
+
+For `https://sho.rt/abc123`:
+
+1. The browser asks its configured DNS resolver to resolve the hostname `sho.rt`. DNS resolves the hostname, not the URL path `/abc123`.
+2. DNS returns the configured CDN edge address (in this architecture).
+3. The browser establishes the transport connection and performs TLS with the CDN. The browser then sends the HTTP request inside that encrypted connection.
+4. The CDN checks its cache:
+   - **Hit:** it may return a fresh cached response directly.
+   - **Miss:** it forwards the request to its configured origin, here the Load Balancer. The CDN-to-origin connection is separate; if HTTPS is configured, it has its own TLS handshake.
+5. The Load Balancer routes the request to a healthy application instance using its configured distribution algorithm.
+6. The application checks Redis:
+   - **Hit:** use the cached short-code mapping.
+   - **Miss:** query PostgreSQL.
+7. If PostgreSQL contains the mapping, the application may populate Redis and generate a redirect response.
+8. If PostgreSQL confirms the short code does not exist, return `404 Not Found`. If PostgreSQL is unavailable and absence cannot be verified, return a temporary service error such as `503 Service Unavailable`, not a false 404.
+
+## 2. TLS boundaries
+
+TLS connections are independent:
+
+- Browser ↔ CDN: connection 1.
+- CDN ↔ Load Balancer: connection 2, when origin HTTPS is configured.
+- Load Balancer ↔ Application: connection 3, when backend re-encryption is enabled.
+
+The CDN and Load Balancer terminate TLS only for the connections configured to terminate there. With backend re-encryption, the Load Balancer acts as a TLS client to the application server and should validate its certificate. `X-Forwarded-Proto: https` communicates the original client-facing scheme; it does not itself enable encryption.
+
+## 3. Load Balancer and stateless application servers
+
+- Health/readiness checks determine whether an application instance should receive new traffic. Thresholds (for example, three failed checks) are configuration choices, not universal constants.
+- Unhealthy instances are removed from new-request routing; healthy instances continue serving traffic.
+- In-flight requests on a crashed instance may fail; they are not automatically migrated. Clients may retry, so operations that can be repeated need appropriate idempotency.
+- Application instances should not keep essential shared application state only in local memory. A different healthy instance can retrieve a committed mapping from shared PostgreSQL (and potentially shared Redis).
+
+## 4. Cache and database responsibilities
+
+- PostgreSQL primary is the source of truth for committed mappings.
+- Redis is an application-level cache, not the source of truth.
+- Cache-aside read: Redis lookup → on miss, query PostgreSQL → populate Redis when a record is found.
+- A confirmed missing record is 404; a database outage on a cache miss is not proof of absence and should produce a temporary failure.
+- Read replicas distribute reads but may lag behind the primary. For read-after-write consistency, use a correctly populated cache or route consistency-sensitive reads to the primary. Ordinary reads may use replicas where eventual consistency is acceptable.
+- Three replicas do not guarantee 3× throughput. Connection limits, query/index efficiency, replica capacity, routing balance and replication overhead affect actual capacity.
+
+## 5. Redirect response and return path
+
+The application generates a response such as:
+
+```http
+HTTP/1.1 302 Found
+Location: https://example.com/article-A
+Cache-Control: no-store
+```
+
+The response travels Application → Load Balancer → CDN → Browser. TLS is handled according to each connection's configuration. Redis and PostgreSQL are application dependencies, not part of the response return path.
+
+The CDN may cache a redirect only if its caching policy permits it. If it has cached `abc123 → article-A` and the owner updates the mapping to article-B, invalidating Redis does not invalidate the CDN entry. A still-fresh CDN response can therefore be stale until TTL expiry or explicit CDN invalidation.
+
+The browser receives the 302 response, reads the `Location` header and makes a separate request to the destination website. The CDN forwards the redirect response; it does not normally follow the redirect on the user's behalf.
+
+## 6. Redirect caching decision
+
+Prefer selective caching rather than caching every redirect automatically:
+
+- Popular, relatively stable redirects can be candidates.
+- Frequently updated redirects need short TTLs or explicit invalidation, or should not be shared-cacheable.
+- Rarely accessed redirects often do not justify CDN caching.
+- Personalized/sensitive responses should not be placed in a shared CDN cache.
+
+Popularity is not the only factor; freshness requirements matter too.
+
+## 7. Add components only for a demonstrated need
+
+Start with the simplest architecture that satisfies requirements. Diagnose bottlenecks using evidence before adding components:
+- DB read pressure may justify better queries/indexes, cache improvements or read replicas.
+- Application CPU pressure may justify application optimization or more instances.
+- Geographic latency for cacheable content may justify CDN coverage.
+- An API Gateway or another CDN is not a universal solution to a database bottleneck.
+
+## Learner's demonstrated understanding
+
+The learner independently:
+- Traced DNS → browser/CDN TLS → CDN cache hit/miss → origin Load Balancer → healthy application → Redis → PostgreSQL → 302 response.
+- Distinguished three independent TLS connections and clarified that forwarded-protocol headers do not turn encryption on.
+- Explained health-check removal, stateless application instances and idempotent retry after ambiguous outcomes.
+- Identified replication lag and proposed Redis population or primary reads for read-after-write consistency.
+- Explained why read replicas do not guarantee linear throughput scaling (connection pools, query effort/indexing, and routing).
+- Identified stale CDN redirects after a DB update even when Redis is invalidated.
+- Chose selective redirect caching based on popularity and freshness.
+- Recommended diagnosing the actual bottleneck before adding infrastructure.
+
+## Revision priorities
+
+1. Keep TLS connection roles precise: the client initiates each handshake; TLS settings, not `X-Forwarded-Proto`, control encryption.
+2. Distinguish 404 (confirmed absence) from 503 (cannot verify because DB is unavailable).
+3. Remember CDN invalidation is independent of Redis invalidation.
+4. Consider concurrent cache-fill/update races and versioning/coordination as a later advanced topic.
+
+## Status
+
+Discussion and formal assessment completed. Assessment: **9.34/10 — READY WITH MINOR REVISION**. The Week 02 practical architecture deliverable and weekly review are still pending; Week 02 is not complete.
