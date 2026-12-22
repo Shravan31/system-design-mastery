@@ -29,8 +29,8 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01–05 discussions, notes, and formal assessments are complete. Lesson 05 TLS termination assessment: **9.2/10 — READY WITH REVISION**.
-- **Next session plan:** Lesson 06 — end-to-end request journey. Build the full URL Shortener request path using the components learned in Week 02; keep it concrete and trace one request and response step by step.
+- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**.
+- **Next session plan:** Complete the Week 02 practical architecture deliverable using the learner's hand-drawn diagram, then Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -43,6 +43,8 @@
 - **Lesson 04 assessment:** [CDN assessment — complete (8.5/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-04-assessment.md)
 - **Lesson 05 notes:** [TLS Termination](weeks/week-02/lessons/05-tls-termination.md)
 - **Lesson 05 assessment:** [TLS Termination assessment — complete (9.2/10, READY WITH REVISION)](weeks/week-02/assessments/lesson-05-assessment.md)
+- **Lesson 06 notes:** [End-to-End Request Journey](weeks/week-02/lessons/06-end-to-end-request-journey.md)
+- **Lesson 06 assessment:** [End-to-End Request Journey assessment — complete (9.34/10, READY WITH MINOR REVISION)](weeks/week-02/assessments/lesson-06-assessment.md)
 - **Assessment distinction:** Formative discussion checks do not count as formal lesson assessments. Formal assessment status is updated only after answers are reviewed.
 
 ## Demonstrated Understanding
@@ -148,10 +150,25 @@ Revision priorities:
 - Distinguish backend health checks from TLS certificate validation.
 - Prefer automated certificate renewal, distribution, and expiry alerts where practical.
 
+## Week 02 — End-to-End Request Journey
+
+Detailed notes: [Lesson 06](weeks/week-02/lessons/06-end-to-end-request-journey.md). Formal assessment: **9.34/10 — READY WITH MINOR REVISION**. Original answers and feedback: [Lesson 06 assessment](weeks/week-02/assessments/lesson-06-assessment.md).
+
+Demonstrated:
+- Traced browser → DNS → CDN → Load Balancer → healthy application → Redis → PostgreSQL → 302 response.
+- Explained three independent TLS connections and the roles of CDN, LB and application endpoints.
+- Applied health checks, stateless servers and idempotency to application failure.
+- Identified replica lag and the need for primary reads or correctly populated Redis for read-after-write consistency.
+- Explained why read replicas do not guarantee linear throughput scaling (connection pools, query/index effort, routing).
+- Identified stale CDN redirect responses even after Redis invalidation.
+- Chose selective redirect caching and recommended diagnosing bottlenecks before adding infrastructure.
+
+Revision priorities: precise TLS client/server roles; 404 vs 503 on DB outage; independent CDN invalidation; later explore cache-fill/update races.
+
 ## Open Items / Next Steps
 
-1. Start Lesson 06 — trace the end-to-end URL Shortener request journey, using the components covered in Lessons 01–05.
-2. The Week 02 end-to-end URL Shortener request-path deliverable and weekly review are still pending; do not mark Week 02 complete until both are saved.
+1. Complete the Week 02 end-to-end URL Shortener request-path deliverable using the learner's hand-drawn architecture diagram; refine request/response arrows and TLS boundaries.
+2. Complete Lesson 07/week assessment and save the Week 02 weekly review; do not mark Week 02 complete until both are saved.
 3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
 4. Use a focused, directly relevant reference for each substantial Learn now topic: exact section, what to read/skip, objective, and estimated time.
 5. At each lesson end, record original answers, corrections, unresolved gaps, and a next-session recall prompt.
@@ -165,9 +182,8 @@ Revision priorities:
 - Carry-forward refinements: freshness conditions, Redis use for properly isolated user data, and the distinction between short TTL and immediate consistency.
 - Lesson 05 TLS termination formal assessment completed: **9.2/10 — READY WITH REVISION**; notes and original answers/feedback are documented.
 - Carry-forward refinements: certificate validation is about backend server identity; health checks and TLS validation are distinct; automate certificate lifecycle operations.
-- Lesson 06 end-to-end request journey is next. Trace the request and response incrementally.
-
-- Week 02 practical request-path deliverable and weekly review remain pending.
+- Lesson 06 end-to-end request journey completed with **9.34/10 — READY WITH MINOR REVISION**. Notes and assessment are saved.
+- Next: finish the practical diagram/explanation and Week 02 review. Week 02 remains in progress.
 
 ## Continuity Checklist for a New Chat
 
