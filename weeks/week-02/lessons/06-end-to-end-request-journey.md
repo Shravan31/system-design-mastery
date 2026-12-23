@@ -131,7 +131,7 @@ The learner independently:
 1. Keep TLS connection roles precise: the client initiates each handshake; TLS settings, not `X-Forwarded-Proto`, control encryption.
 2. Distinguish 404 (confirmed absence) from 503 (cannot verify because DB is unavailable).
 3. Remember CDN invalidation is independent of Redis invalidation.
-4. Consider concurrent cache-fill/update races and versioning/coordination as a later advanced topic.
+4. Concurrent cache-fill/update races are deliberately deferred. For the current URL Shortener, keep PostgreSQL as the source of truth, update/invalidate Redis only after a successful DB commit, and treat Redis repair as best-effort with monitoring/retry if Redis is unavailable. Do not add distributed locks now. Revisit concurrent updates, race conditions, and optimistic/pessimistic locking in [Week 15 — UML and concurrency](../../week-15/README.md).
 
 ## Status
 
