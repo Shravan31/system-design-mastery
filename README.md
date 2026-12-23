@@ -13,7 +13,7 @@ When starting a new chat, read [`CURRENT-LEARNING-STATE.md`](CURRENT-LEARNING-ST
 1. Read `ROADMAP.md` and `resources/LEARNING-ORDER.md`.
 2. Each week, work from the matching `weeks/week-XX/README.md`.
 3. Tick tasks only when you can explain or demonstrate them.
-4. Save diagrams, code, trade-off notes, and assessments in the relevant folders.
+4. Save diagrams, code, trade-off notes, and assessments in the relevant folders. Preserve learner-created drawings in each week's `diagrams/` folder and link them from the matching lesson notes; see `LEARNING-PROTOCOL.md` for the naming convention.
 5. Update `PROGRESS.md` during your weekly review.
 6. Keep DSA practice running alongside System Design; see `05-DSA/README.md`.
 
