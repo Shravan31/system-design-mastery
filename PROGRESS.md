@@ -74,6 +74,10 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 
 **Next step:** Complete the Week 02 architecture diagram/explanation and Lesson 07/week review. Week 02 remains in progress until the practical deliverable and weekly review are saved.
 
+## Drawing archive convention
+
+Preserve learner-created lesson drawings in each week's `diagrams/` folder, named with both week and lesson identifiers (for example, `week-02-lesson-06-url-shortener-architecture.png`). Link each image from its matching lesson notes and, when it supports a weekly deliverable, the weekly README. See the [learning protocol](LEARNING-PROTOCOL.md#learner-created-drawing-and-diagram-archive). The Week 02 Lesson 06 original drawing is awaiting re-upload before it can be committed.
+
 ## Weekly review log
 
 Copy this block for each week:
