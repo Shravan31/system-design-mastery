@@ -31,7 +31,7 @@
 
 - **Week:** 02 — Request Path & Edge Components
 - **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**.
-- **Next session plan:** Re-upload the previously reviewed hand-drawn architecture diagram (the image is not currently available in this session), save it under `weeks/week-02/diagrams/week-02-lesson-06-url-shortener-architecture.png`, link it from Lesson 06 notes and this week's README, and complete the practical explanation. Then complete Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
+- **Next session plan:** Continue the Week 02 review with fresh application scenarios rather than repeating the Lesson 06 end-to-end walkthrough. The learner's reviewed hand-drawn architecture still needs to be saved as the practical deliverable if the original image is re-uploaded; then complete Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -166,6 +166,14 @@ Demonstrated:
 
 Revision priorities: precise TLS client/server roles; 404 vs 503 on DB outage; independent CDN invalidation; later explore cache-fill/update races.
 
+### Latest formative scenario — concurrent URL updates
+
+The learner challenged whether simultaneous updates to one short code are a realistic requirement and correctly asked whether we were introducing unnecessary complexity. Repository review confirmed that concurrency is explicitly planned for Week 15 (race conditions, thread safety, optimistic/pessimistic locking), with related foundations in Weeks 05, 07, 08 and 17.
+
+Decision: keep the current URL Shortener design simple. PostgreSQL remains the source of truth; update/invalidate Redis only after a successful DB commit. If PostgreSQL commits but Redis is unavailable, report the DB update as successful, then monitor/retry cache repair or invalidation. Concurrent cache update/fill races are documented as a known limitation and deferred to Week 15. No distributed lock or optimistic-locking implementation is added now. See [URL Shortener design boundary](projects/url-shortener/README.md) and [Week 15 carry-forward exercise](weeks/week-15/README.md).
+
+The learner also applied the CDN freshness scenario: a 5-second TTL bounds ordinary cache freshness under the configured policy, but TTL expiry is distinct from explicit invalidation; Redis and CDN caches require independent handling.
+
 ## Open Items / Next Steps
 
 1. Re-upload the learner's previously reviewed hand-drawn architecture image; save the original in `weeks/week-02/diagrams/week-02-lesson-06-url-shortener-architecture.png`, link it from Lesson 06 notes and the Week 02 README, and complete the practical explanation. The image file itself has not yet been committed.
@@ -185,6 +193,7 @@ Revision priorities: precise TLS client/server roles; 404 vs 503 on DB outage; i
 - Lesson 05 TLS termination formal assessment completed: **9.2/10 — READY WITH REVISION**; notes and original answers/feedback are documented.
 - Carry-forward refinements: certificate validation is about backend server identity; health checks and TLS validation are distinct; automate certificate lifecycle operations.
 - Lesson 06 end-to-end request journey completed with **9.34/10 — READY WITH MINOR REVISION**. Notes and assessment are saved.
+- Follow-up formative scenarios (not a new formal assessment): applied a 5-second CDN TTL and identified stale-serving risk if purge is delayed; correctly reasoned that a committed PostgreSQL update remains successful if Redis is unavailable; chose to defer concurrent cache-update protection until Week 15 rather than over-engineer the current design.
 - Next: finish the practical diagram/explanation and Week 02 review. Week 02 remains in progress.
 
 ## Continuity Checklist for a New Chat
