@@ -13,6 +13,21 @@ Class/sequence diagrams; locks; race conditions; thread safety; optimistic/pessi
 ## Ordered references
 Awesome Low Level Design; language official concurrency docs.
 
+## Carry-forward exercise from the URL Shortener
+
+Revisit the intentionally deferred concurrent-update limitation documented in [the URL Shortener project](../../projects/url-shortener/README.md).
+
+Scenario: two authorized update requests target the same short code close together. PostgreSQL commits both updates, while Redis cache writes/invalidations may complete in a different order or race with a cache fill.
+
+Use this as a practical case study to:
+- Identify the possible race conditions and stale-cache outcomes.
+- Distinguish database transaction correctness from cache consistency.
+- Compare a simple last-write-wins policy, optimistic locking/version checks, and pessimistic locking.
+- Decide which protection belongs in PostgreSQL and which is needed around cache updates.
+- Explain the complexity and operational cost of each option.
+
+Do not implement or introduce distributed locking in the URL Shortener before this week.
+
 ## Assessment
 What is a race condition? How do you prevent double booking? Compare optimistic and pessimistic locking.
 
