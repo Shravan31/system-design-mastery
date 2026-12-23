@@ -10,6 +10,7 @@
 - **Goal:** Build practical system-design skills for product-company interviews and long-term engineering growth.
 - **Baseline:** 24-week roadmap. The roadmap is a guide, not a rigid sequence; adapt depth, order, exercises, and time based on demonstrated understanding while preserving core outcomes.
 - **Learning style:** Balanced, conversation-first, practical, selected free references, diagrams where useful, honest feedback, active recall and revision.
+- **Drawing archive convention:** Preserve learner-created drawings in `weeks/week-XX/diagrams/` using `week-XX-lesson-YY-short-description` filenames, and link them from the matching lesson notes and weekly README when relevant. See the [drawing archive rules](LEARNING-PROTOCOL.md#learner-created-drawing-and-diagram-archive).
 - **Available time:** Plan around approximately 5–7 hours/week unless the learner updates this; avoid overloading the learner with parallel tracks.
 - **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and lesson/assessment documents.
 - **Revision guardrail:** Keep recall checkpoints short and embedded in the next planned session. Revisit only demonstrated gaps; don't repeat whole lessons or delay progression when the learner can explain/apply the concept.
@@ -30,7 +31,7 @@
 
 - **Week:** 02 — Request Path & Edge Components
 - **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**.
-- **Next session plan:** Complete the Week 02 practical architecture deliverable using the learner's hand-drawn diagram, then Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
+- **Next session plan:** Re-upload the previously reviewed hand-drawn architecture diagram (the image is not currently available in this session), save it under `weeks/week-02/diagrams/week-02-lesson-06-url-shortener-architecture.png`, link it from Lesson 06 notes and this week's README, and complete the practical explanation. Then complete Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -167,7 +168,8 @@ Revision priorities: precise TLS client/server roles; 404 vs 503 on DB outage; i
 
 ## Open Items / Next Steps
 
-1. Complete the Week 02 end-to-end URL Shortener request-path deliverable using the learner's hand-drawn architecture diagram; refine request/response arrows and TLS boundaries.
+1. Re-upload the learner's previously reviewed hand-drawn architecture image; save the original in `weeks/week-02/diagrams/week-02-lesson-06-url-shortener-architecture.png`, link it from Lesson 06 notes and the Week 02 README, and complete the practical explanation. The image file itself has not yet been committed.
+2. Complete the Week 02 end-to-end URL Shortener request-path deliverable using the learner's hand-drawn architecture diagram; refine request/response arrows and TLS boundaries.
 2. Complete Lesson 07/week assessment and save the Week 02 weekly review; do not mark Week 02 complete until both are saved.
 3. Schedule later revision only for gaps that remain after a checkpoint; do not repeatedly revisit concepts already recalled and applied.
 4. Use a focused, directly relevant reference for each substantial Learn now topic: exact section, what to read/skip, objective, and estimated time.
