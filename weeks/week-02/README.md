@@ -64,6 +64,12 @@ Some topics may be revisited in more depth in later weeks. The purpose here is t
 
 Extend the Week 01 URL shortener architecture diagram.
 
+### Learner drawing archive
+
+- Save the reviewed original hand-drawn architecture image at `diagrams/week-02-lesson-06-url-shortener-architecture.png`.
+- Link the image from [Lesson 06 notes](lessons/06-end-to-end-request-journey.md) and retain the original drawing as learner work; any later polished redraw should be stored separately.
+- **Current status:** The drawing was reviewed during the lesson, but its image file still needs to be re-uploaded before it can be committed and linked.
+
 The deliverable should show:
 - Client and DNS resolution.
 - CDN/edge where appropriate.
