@@ -115,6 +115,16 @@ Guidelines:
 - Record significant revision outcomes and unresolved gaps in the relevant lesson/assessment or weekly review, and update the progress tracker when useful.
 - Use the connected GitHub tools for repository changes; report success only after the write confirms it.
 
+### Learner-created drawing and diagram archive
+
+- Preserve learner-created hand-drawn architecture sketches and diagrams in the repository alongside the relevant week's lesson materials. These drawings are evidence of the learner's own design reasoning and should not be silently replaced by polished redraws.
+- Store image files in a week-level `diagrams/` directory: `weeks/week-XX/diagrams/`.
+- Use a consistent filename that includes both week and lesson identifiers, followed by a concise subject, for example: `week-02-lesson-06-url-shortener-architecture.png`. Keep the original image format where practical; use a clear, descriptive extension.
+- Link each drawing from its corresponding lesson notes using a relative Markdown image link and a short caption/description. If a refined version is later created, retain the original and label the refined version clearly (for example, add `-refined` to its filename).
+- Review the drawing with the learner before documenting it. Do not claim an image has been committed if the original file is not available or the GitHub write has not succeeded. If the drawing is missing from the current session, ask the learner to upload it again rather than recreating it from memory.
+- When a drawing is part of a weekly practical deliverable, link it from the weekly README as well as the relevant lesson notes. Update the continuity state and progress tracker when this changes the next step or deliverable status.
+- Apply this convention to all future weeks and relevant projects; project-specific diagrams may live in the project's own documentation structure, but should retain clear week/lesson context when they originate from a lesson.
+
 ## Weekly review — required at the end of every week
 At the end of each week, after its assessment and deliverable, provide an honest, motivating, evidence-based review. Evaluate:
 
