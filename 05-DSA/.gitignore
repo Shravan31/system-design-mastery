@@ -1,0 +1,4 @@
+/problems/**/!(.gitkeep)
+/problems/**/*.out
+/problems/**/*.exe
+/problems/**/*.bin
