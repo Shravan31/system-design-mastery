@@ -1,4 +1,5 @@
-/problems/**/!(.gitkeep)
-/problems/**/*.out
-/problems/**/*.exe
-/problems/**/*.bin
+# Compiled C++ binaries and build output
+*.out
+*.exe
+*.bin
+.build/
