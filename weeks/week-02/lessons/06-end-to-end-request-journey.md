@@ -4,41 +4,51 @@
 
 Trace a URL Shortener request from the browser through DNS, TLS, CDN, Load Balancer, application servers, Redis and PostgreSQL, then trace the redirect response back. Understand the responsibilities and boundaries between components rather than treating the architecture as a mandatory stack.
 
+## Learner-created architecture drawing
+
+The learner re-uploaded the original hand-drawn URL Shortener architecture during the Week 02 review. It was reviewed together; the learner noted that TLS connection 1 was incorrectly drawn between Browser and DNS. The corrected model is DNS lookup first, then Browser ↔ CDN TLS 1. The reference architecture also keeps TLS 2 from CDN to origin Load Balancer (when origin HTTPS is enabled) and TLS 3 from Load Balancer to application servers (backend re-encryption).
+
+**Archive status:** The original upload is available in this conversation, but the binary image has not yet been committed to the repository. Once the repository image upload is completed, link it here at `../diagrams/week-02-lesson-06-url-shortener-architecture.webp`. Preserve the original unchanged; any polished redraw should be a separate file.
+
 ## 1. Request journey
 
 For `https://sho.rt/abc123`:
 
 ```mermaid
 flowchart TD
-    B[Browser] -->|Resolve sho.rt| DNS[DNS Resolver]
-    DNS -->|CDN edge IP| B
-    B -->|TLS connection 1 + HTTPS request| CDN[CDN Edge]
-    CDN --> HIT{Fresh cache hit?}
-    HIT -->|Yes| CACHED[Return cached redirect response]
-    HIT -->|No: cache miss| ORIGIN[TLS connection 2 if HTTPS<br/>Forward to configured origin]
+    B[Browser] -->|DNS lookup for sho.rt| DNS[DNS resolver]
+    DNS -->|Returns CDN edge address| B
+    B -->|TLS 1: HTTPS request| CDN[CDN edge]
+    CDN --> HIT{Fresh CDN cache hit?}
+    HIT -->|Yes| CACHED[Cached redirect response]
+    HIT -->|No: cache miss| ORIGIN[TLS 2: HTTPS to configured origin]
     ORIGIN --> LB[Load Balancer]
-    LB --> HC{Healthy app instance available?}
-    HC -->|No| E503[503 Service Unavailable]
-    HC -->|Yes| APP[Application Server]
-    APP --> R[Check Redis]
-    R --> RHIT{Mapping in Redis?}
+    LB -->|TLS 3: backend re-encryption| APP[Healthy application server]
+    APP --> R[Redis lookup]
+    R --> RHIT{Mapping cached?}
     RHIT -->|Yes| MAP[Use cached mapping]
     RHIT -->|No| DB[Query PostgreSQL primary]
     DB --> FOUND{Mapping exists?}
     FOUND -->|Yes| POP[Populate Redis]
     POP --> MAP
     FOUND -->|No| E404[404 Not Found]
-    DB -.->|Database unavailable| E503
-    MAP --> RESP[Generate 302 Found<br/>Location: destination URL]
+    DB -.->|DB unavailable| E503[503 Service Unavailable]
+    MAP --> RESP[Generate 302 + Location]
     CACHED --> BROWSER[Browser receives response]
-    RESP --> BACK[Return via LB and CDN]
+    RESP --> BACK[App → LB → CDN]
     E404 --> BACK
     E503 --> BACK
     BACK --> BROWSER
     BROWSER -->|New request to Location| DEST[Destination website]
 ```
 
-**TLS note:** Browser ↔ CDN is connection 1. CDN ↔ LB is connection 2 when origin HTTPS is enabled. LB ↔ application is connection 3 when backend TLS re-encryption is enabled. These connections are independent.
+**TLS boundaries:** DNS resolution happens before the browser connects to the CDN; it is not TLS connection 1 in this HTTPS path. The three independent TLS connections are:
+
+1. Browser ↔ CDN (TLS 1).
+2. CDN ↔ Load Balancer/origin (TLS 2, when origin HTTPS is enabled).
+3. Load Balancer ↔ Application Server (TLS 3, with backend re-encryption enabled).
+
+The CDN terminates TLS 1 and, when configured, acts as a TLS client for TLS 2. The Load Balancer terminates TLS 2 and acts as a TLS client for TLS 3. The application server presents a certificate that the Load Balancer validates. Each connection has its own handshake and encryption boundary.
 
 1. The browser asks its configured DNS resolver to resolve the hostname `sho.rt`. DNS resolves the hostname, not the URL path `/abc123`.
 2. DNS returns the configured CDN edge address (in this architecture).
