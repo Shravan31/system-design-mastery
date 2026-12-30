@@ -205,3 +205,17 @@ The learner also applied the CDN freshness scenario: a 5-second TTL bounds ordin
 5. Resume from **Current Position**; do not make the learner repeat information already recorded.
 6. Ask one question at a time and do not advance until the current foundation is clear.
 7. Be candid about uncertainty; do not invent progress, scores, references, or repository updates.
+
+## Parallel DSA interview track — 2027
+
+- **Goal:** Prepare for SDE / AI-engineering interviews at top product companies (MAANG-level) in 2027.
+- **Learner baseline:** 4 years' experience; 250+ LeetCode / GeeksforGeeks problems solved (self-reported); intermediate; C++20 primary, Java core and Python basics; approximately 1 hour/day. Interview date not yet set.
+- **Plan:** [05-DSA/README.md](05-DSA/README.md) — adaptive topic roadmap, coaching sequence, daily cadence, weekend mock format and revision rules.
+- **Tracker:** [05-DSA/DSA-TRACKER.md](05-DSA/DSA-TRACKER.md) — diagnostic status, problem log, mistake log and mock history.
+- **Environment:** [05-DSA/CODEX-SETUP.md](05-DSA/CODEX-SETUP.md), [05-DSA/AGENTS.md](05-DSA/AGENTS.md), [C++ starter template](05-DSA/templates/problem.cpp), and [VS Code build task](.vscode/tasks.json).
+- **Coaching rules:** Three diagnostics, sequentially and increasing in difficulty; brute force first, then optimisation, then code. Progressive hints only. Review correctness, edge cases, complexity, readability and tests. Do not reveal the pattern before the attempt. Adapt difficulty and maintain spaced-revision mistakes.
+- **Weekend:** 45-minute mock with two problems and follow-ups; learner reports actual time. Score problem solving, coding, communication and testing; provide a candid Hire / No Hire coaching verdict.
+- **Current DSA position:** Diagnostic 1 — “The longest stable segment” has been presented in the active chat. Awaiting the learner's brute-force approach; no diagnosis or score recorded yet. Diagnostics 2 and 3 are not assigned.
+- **Topic coverage baseline:** arrays, strings, hashing, two pointers, sliding window, binary search, stacks, queues, linked lists, trees, heaps, tries, graphs, union-find, greedy, backtracking, dynamic programming and bit manipulation. Tune sequence/depth based on diagnostic evidence without silently dropping coverage.
+- **Continuity:** In a new DSA chat, read the DSA README and tracker first, then resume the pending diagnostic or revision item. Keep these records updated after meaningful milestones.
+
