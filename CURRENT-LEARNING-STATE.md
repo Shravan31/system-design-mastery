@@ -30,8 +30,8 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**.
-- **Next session plan:** Continue the Week 02 review with fresh application scenarios rather than repeating the Lesson 06 end-to-end walkthrough. The learner's reviewed hand-drawn architecture still needs to be saved as the practical deliverable if the original image is re-uploaded; then complete Lesson 07/week review. Do not mark Week 02 complete until the deliverable and review are saved.
+- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**. Lesson 07 five-scenario formative review is complete and documented.
+- **Next session plan:** Finish the Week 02 practical deliverable: archive the learner's re-uploaded original hand-drawn diagram in `weeks/week-02/diagrams/`, link it from Lesson 06 notes and Week 02 README, and complete the component-responsibility explanation. Lesson 07 scenario review is complete. Do not mark Week 02 complete until the drawing is committed and practical explanation/weekly reflection are saved.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
