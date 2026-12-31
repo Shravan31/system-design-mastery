@@ -16,7 +16,7 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 | Week | Topic | Status | Evidence / commit |
 |---:|---|---|---|
 | 01 | Requirements and capacity estimation | Complete | [Week 01 materials](weeks/week-01/README.md) — Lessons 01–08, assessment, design deliverable, and weekly review completed |
-| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–06 documented and formally assessed (8/10, 9/10, 8.5/10, 8.5/10, 9.2/10, 9.34/10; Lesson 06 READY WITH MINOR REVISION). Practical request-path deliverable and weekly review remain pending. |
+| 02 | Request path and edge components | In progress | [Week 02 tracker](weeks/week-02/README.md) — Lessons 01–06 documented and formally assessed; Lesson 07 scenarios and [practical component review](weeks/week-02/assessments/practical-component-review.md) documented. Original drawing archive and weekly reflection remain pending. |
 | 03 | Data stores and database scaling | Not started | |
 | 04 | Caching and rate limiting | Not started | |
 | 05 | Consistency, CAP, availability | Not started | |
@@ -69,10 +69,11 @@ Update this file once a week. Use [x] when a deliverable is genuinely complete.
 - [x] Lesson 04 CDN notes documented and formal assessment completed (8.5/10, READY WITH REVISION).
 - [x] Lesson 05 TLS termination notes documented and formal assessment completed (9.2/10, READY WITH REVISION).
 - [x] Lesson 06 end-to-end request journey notes documented and formal assessment completed (9.34/10, READY WITH MINOR REVISION).
-- [ ] Week 02 end-to-end URL Shortener request-path deliverable completed.
+- [x] Week 02 component-by-component practical explanation documented.
+- [ ] Week 02 original hand-drawn architecture image archived and linked.
 - [ ] Week 02 weekly review saved and readiness recorded.
 
-**Next step:** Complete the Week 02 architecture diagram/explanation and Lesson 07/week review. Week 02 remains in progress until the practical deliverable and weekly review are saved.
+**Next step:** Archive the original architecture drawing and save the Week 02 weekly reflection. Week 02 remains in progress until both are complete.
 
 ## Drawing archive convention
 
