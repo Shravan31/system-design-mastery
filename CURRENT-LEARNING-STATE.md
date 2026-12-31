@@ -30,8 +30,8 @@
 ## Current Position
 
 - **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**. Lesson 07 five-scenario formative review is complete and documented.
-- **Next session plan:** Finish the Week 02 practical deliverable: archive the learner's re-uploaded original hand-drawn diagram in `weeks/week-02/diagrams/`, link it from Lesson 06 notes and Week 02 README, and complete the component-responsibility explanation. Lesson 07 scenario review is complete. Do not mark Week 02 complete until the drawing is committed and practical explanation/weekly reflection are saved.
+- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**. Lesson 07 five-scenario formative review and the component-by-component practical explanation are documented.
+- **Next session plan:** Archive the learner's original hand-drawn diagram in `weeks/week-02/diagrams/` and link it from Lesson 06 notes and Week 02 README; then save the Week 02 weekly reflection. The component-responsibility explanation is complete and documented in [Practical Component Review](weeks/week-02/assessments/practical-component-review.md). Do not mark Week 02 complete until the drawing and weekly reflection are saved.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -62,7 +62,13 @@ Key design decisions/reasoning:
 
 An earlier assessment was approximately 7.4/10. Treat this as a directional assessment, not a precise measurement. Continue gathering evidence through independent reasoning and practical application.
 
-### Week 02 — DNS
+### Week 02 — Practical component review
+
+The learner completed a component-by-component explanation after the Lesson 07 scenario review. Evidence and feedback: [Practical Component Review](weeks/week-02/assessments/practical-component-review.md). Demonstrated sound reasoning about PostgreSQL as source of truth, Redis cache-aside and negative caching, behaviour during PostgreSQL/Redis outages, admission control to protect the database, and Load Balancer health-check removal/recovery. Full end-to-end tracing was not repeated again because it had already been practised several times.
+
+Remaining Week 02 items: archive and link the original hand-drawn diagram, then save the weekly reflection. Week 02 remains in progress.
+
+## Week 02 — DNS
 
 Formal assessment completed: **8/10 — READY WITH REVISION**. Detailed answers and feedback: [Lesson 01 assessment](weeks/week-02/assessments/lesson-01-assessment.md).
 
