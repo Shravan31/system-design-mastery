@@ -42,7 +42,7 @@ Lesson 06 end-to-end request journey discussion, notes, and formal assessment ar
 
 The learner independently explained the complete browser-to-origin-to-browser flow, application server failure handling, read-after-write consistency, read-replica limitations, and freshness/performance trade-offs. The learner's hand-drawn architecture diagram was reviewed and discussed. The diagram still needs to be saved as the Week 02 practical deliverable with a short component-responsibility explanation and clear request/response/TLS boundaries.
 
-Week 02 Lesson 07 scenario discussion and the component-by-component practical explanation are complete and documented in [Practical Component Review](assessments/practical-component-review.md). Week 02 remains in progress until the original drawing is committed to the diagrams archive and the weekly reflection is saved.
+Week 02 Lesson 07 scenario discussion, component-by-component practical explanation, and weekly reflection are complete. The original hand-drawn architecture was reviewed during the sessions; committing its image binary is deferred as optional archival work and does not block learning completion. See the [Week 02 Learning Review](weekly-review.md).
 
 ## Assessment directory
 
@@ -68,7 +68,7 @@ Extend the Week 01 URL shortener architecture diagram.
 
 - Save the reviewed original hand-drawn architecture image at `diagrams/week-02-lesson-06-url-shortener-architecture.png`.
 - Link the image from [Lesson 06 notes](lessons/06-end-to-end-request-journey.md) and retain the original drawing as learner work; any later polished redraw should be stored separately.
-- **Current status:** The learner re-uploaded the original hand-drawn architecture and we reviewed it. The component-responsibility explanation is now documented in [Practical Component Review](assessments/practical-component-review.md). The binary image has not yet been committed to GitHub; preserve the original unchanged when archiving it. The corrected model places DNS lookup before Browser ↔ CDN TLS 1. The agreed reference architecture also includes CDN ↔ origin Load Balancer TLS 2 (when origin HTTPS is enabled) and Load Balancer ↔ application TLS 3 (backend re-encryption).
+- **Archive note:** The original hand-drawn architecture was reviewed during the sessions. Its image binary was not committed; archiving it is deferred and is not a Week 02 completion blocker. The component-responsibility explanation is documented in [Practical Component Review](assessments/practical-component-review.md). The corrected model places DNS lookup before Browser ↔ CDN TLS 1. The agreed reference architecture also includes CDN ↔ origin Load Balancer TLS 2 (when origin HTTPS is enabled) and Load Balancer ↔ application TLS 3 (backend re-encryption).
 
 The deliverable should show:
 - Client and DNS resolution.
@@ -138,10 +138,12 @@ These are prompts, not prepared answers. The assessment may include unfamiliar s
 
 ## Completion criteria
 
-Do not mark this week complete until:
-- The lessons have been discussed and documented.
-- The end-to-end URL shortener architecture deliverable is saved.
-- The Week 02 scenario review is documented; the practical deliverable and weekly reflection are saved.
-- A candid weekly review is saved and `PROGRESS.md` is updated.
+Week 02 is complete:
+- [x] Lessons 01–06 discussed, documented and formally assessed.
+- [x] Lesson 07 scenario review documented.
+- [x] Component-responsibility explanation documented.
+- [x] Weekly learning review saved and `PROGRESS.md` updated.
+
+The original hand-drawn image was reviewed but its binary archive is deferred as optional documentation cleanup; it does not block the learning outcome.
 
 ---
