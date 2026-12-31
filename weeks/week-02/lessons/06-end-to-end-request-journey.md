@@ -8,7 +8,7 @@ Trace a URL Shortener request from the browser through DNS, TLS, CDN, Load Balan
 
 The learner re-uploaded the original hand-drawn URL Shortener architecture during the Week 02 review. It was reviewed together; the learner noted that TLS connection 1 was incorrectly drawn between Browser and DNS. The corrected model is DNS lookup first, then Browser ↔ CDN TLS 1. The reference architecture also keeps TLS 2 from CDN to origin Load Balancer (when origin HTTPS is enabled) and TLS 3 from Load Balancer to application servers (backend re-encryption).
 
-**Archive status:** The original upload is available in this conversation, but the binary image has not yet been committed to the repository. Once the repository image upload is completed, link it here at `../diagrams/week-02-lesson-06-url-shortener-architecture.webp`. Preserve the original unchanged; any polished redraw should be a separate file.
+**Archive status:** The original drawing was reviewed during the Week 02 sessions. Its binary image was not committed to the repository; archiving the image is deferred as optional documentation cleanup. The architecture reasoning and component responsibilities are preserved in these notes and the [Practical Component Review](../assessments/practical-component-review.md).
 
 ## 1. Request journey
 
