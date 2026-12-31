@@ -29,9 +29,9 @@
 
 ## Current Position
 
-- **Week:** 02 — Request Path & Edge Components
-- **Current position:** Lessons 01–06 discussions, notes, and formal assessments are complete. Lesson 06 assessment: **9.34/10 — READY WITH MINOR REVISION**. Lesson 07 five-scenario formative review and the component-by-component practical explanation are documented.
-- **Next session plan:** Archive the learner's original hand-drawn diagram in `weeks/week-02/diagrams/` and link it from Lesson 06 notes and Week 02 README; then save the Week 02 weekly reflection. The component-responsibility explanation is complete and documented in [Practical Component Review](weeks/week-02/assessments/practical-component-review.md). Do not mark Week 02 complete until the drawing and weekly reflection are saved.
+- **Week:** 03 — Data Stores and Database Scaling
+- **Current position:** Week 02 is complete. Lessons 01–06, formal assessments, Lesson 07 scenario review, practical component explanation, and weekly review are documented. Week 03 has started with the relational-versus-NoSQL opening question.
+- **Next session plan:** Continue Week 03 Lesson 1: relational versus NoSQL data stores, using the URL Shortener as the running example. The Week 02 drawing binary archive is deferred optional cleanup and does not block completion.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
@@ -62,7 +62,11 @@ Key design decisions/reasoning:
 
 An earlier assessment was approximately 7.4/10. Treat this as a directional assessment, not a precise measurement. Continue gathering evidence through independent reasoning and practical application.
 
-### Week 02 — Practical component review
+### Week 02 — Completion
+
+Week 02 is complete. Evidence: [Week 02 tracker](weeks/week-02/README.md), [Lesson 07 scenario review](weeks/week-02/assessments/lesson-07-scenario-review.md), [Practical Component Review](weeks/week-02/assessments/practical-component-review.md), and [weekly learning review](weeks/week-02/weekly-review.md). The original drawing was reviewed but its binary archive is deferred optional cleanup; it is not a learning blocker.
+
+## Week 02 — Practical component review
 
 The learner completed a component-by-component explanation after the Lesson 07 scenario review. Evidence and feedback: [Practical Component Review](weeks/week-02/assessments/practical-component-review.md). Demonstrated sound reasoning about PostgreSQL as source of truth, Redis cache-aside and negative caching, behaviour during PostgreSQL/Redis outages, admission control to protect the database, and Load Balancer health-check removal/recovery. Full end-to-end tracing was not repeated again because it had already been practised several times.
 
