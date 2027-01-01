@@ -18,6 +18,8 @@ Introduce each technology only when the design requires it. We are learning syst
 
 ## Project execution strategy
 
+The active learning model is **build while learning, with AI-assisted implementation**. System Design remains the foundation, but project work is not postponed until theory is complete. Use AI to accelerate routine implementation; use learner/coach time for architecture, trade-offs, code review, verification, debugging, testing, and reliability. Generated code is a proposal, not an authority: inspect it, run it, test edge cases, and understand it before accepting it.
+
 ### 1. URL Shortener — flagship, developed throughout the course
 
 Start with the design already discussed in Week 01 and progressively implement it as Week 02 and later concepts are learned.
@@ -63,16 +65,16 @@ For each meaningful milestone:
 
 1. **Requirements:** define functional/non-functional requirements and assumptions.
 2. **Design:** produce APIs, data model, architecture diagrams, critical flows, and trade-offs.
-3. **Implement:** learner writes the core code; use small, reviewable increments.
-4. **Test:** unit/integration tests and failure or load experiments appropriate to the milestone.
-5. **Review:** inspect code and design, identify bottlenecks/gaps, and record what changed and why.
+3. **Implement:** use small, reviewable increments. The learner can write code directly or use AI to generate/scaffold routine implementation. Choose the fastest learning-effective method; do not require manual boilerplate typing.
+4. **Verify:** inspect generated or handwritten code, run it, add unit/integration tests, and test relevant edge cases and failures.
+5. **Review:** the learner explains the flow and key decisions; inspect code and design, identify bottlenecks/gaps, and record what changed and why.
 
-The learner should make the important design decisions and implement the work. Guidance should focus on explaining, asking questions, reviewing, and troubleshooting—not handing over a copy-paste solution.
+The learner owns the requirements, important design decisions, verification, and understanding—not necessarily every keystroke. AI may accelerate implementation, but unexplained or untested generated code is not considered completed work. Coaching should focus on engineering judgement, effective AI collaboration, review, and troubleshooting.
 
 ## Time and scope guardrails
 
-- Keep System Design learning as the primary objective.
-- Use a flexible balance of roughly **60% concepts/design, 30% implementation, and 10% revision**, adjusted to the week's difficulty and available time.
+- Keep System Design as the foundation while making practical engineering central.
+- Use a flexible starting allocation of roughly **40% System Design, 30% hands-on implementation, 20% AI-assisted engineering practice, and 10% revision/assessment**. This replaces the older 60/30/10 split and must fit within the learner's available hours; it is not extra work.
 - Avoid starting all projects at once. The URL Shortener is the active flagship; other projects begin only when their concepts appear in the course.
 - Prefer a small working slice and a clear experiment over premature production-scale complexity.
 
