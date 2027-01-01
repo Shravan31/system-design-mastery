@@ -9,7 +9,9 @@
 - **Repository:** [system-design-mastery](https://github.com/Shravan31/system-design-mastery)
 - **Goal:** Build practical system-design skills for product-company interviews and long-term engineering growth.
 - **Baseline:** 24-week roadmap. The roadmap is a guide, not a rigid sequence; adapt depth, order, exercises, and time based on demonstrated understanding while preserving core outcomes.
-- **Learning style:** Balanced, conversation-first, practical, selected free references, diagrams where useful, honest feedback, active recall and revision.
+- **Learning style:** Practical, AI-assisted engineering with System Design as the foundation. Build while learning; use AI to accelerate routine coding, while focusing learner effort on architecture, trade-offs, code understanding, verification, testing, debugging, and reliability. Prefer tangible weekly outcomes over lesson-count progress.
+- **Available time:** Approximately 8–10 hours/week as a working budget when available; do not overload or assume every hour must be filled.
+- **Starting allocation:** Roughly 40% System Design, 30% hands-on engineering, 20% AI-assisted engineering practice, and 10% revision/assessment. Flexible and integrated—not additional parallel tracks.
 - **Drawing archive convention:** Preserve learner-created drawings in `weeks/week-XX/diagrams/` using `week-XX-lesson-YY-short-description` filenames, and link them from the matching lesson notes and weekly README when relevant. See the [drawing archive rules](LEARNING-PROTOCOL.md#learner-created-drawing-and-diagram-archive).
 - **Available time:** Plan around approximately 5–7 hours/week unless the learner updates this; avoid overloading the learner with parallel tracks.
 - **Source of truth:** [LEARNING-PROTOCOL.md](LEARNING-PROTOCOL.md), roadmap, weekly README files, and lesson/assessment documents.
@@ -23,15 +25,21 @@
 - **Learning boundary:** Architecture and system-design reasoning remain language/framework independent. FastAPI is the implementation vehicle, not the subject of the course.
 - **Active flagship:** URL Shortener, progressively implemented alongside the lessons.
 - **Later projects:** Notification Service (async systems), Chat Application (real-time communication), News Feed (feed/scaling), Video Platform (media delivery), Ride Booking (location/coordination), plus the existing LLD and Payment System milestones. Start each only when its concepts are taught.
-- **Project workflow:** requirements → design → implement → test → review. The learner makes key decisions and writes the core code; coaching focuses on explanation, review, and troubleshooting.
-- **Time guardrail:** Roughly 60% concepts/design, 30% implementation, 10% revision as a flexible starting point. Do not overload or start all projects at once.
+- **Project workflow:** requirements → design → AI-assisted or learner-led implementation → verify/test → review/document. The learner owns key decisions and understanding, not necessarily every keystroke. Generated code must be inspected, run, tested, and explained before acceptance.
+- **Time guardrail:** Use the flexible 40/30/20/10 allocation above. Do not overload or start all projects at once.
 - **Detailed plan:** [projects/README.md](projects/README.md).
+
+## Learning model update — 2027-01-01
+
+The learner explicitly agreed to shift away from a theory-first/lesson-count approach. Keep the 24-week roadmap and completed work, but deliver it through practical, AI-assisted engineering. System Design remains the foundation; hands-on project outcomes become central. AI should accelerate boilerplate and routine implementation, while coaching emphasises requirements, architecture, trade-offs, code review, debugging, testing, failure analysis, and understanding generated code. Do not blindly follow legacy lesson sequencing if a practical project milestone can teach the same objectives more effectively. Do not abandon important roadmap coverage; integrate it into project work and targeted lessons.
+
+Primary motivation to address: the learner feels they are not building enough real-world work, has limited time across System Design and AI, and worries about progressing too slowly. Make weekly progress visible and sustainable; avoid unnecessary micro-lessons and manual boilerplate exercises.
 
 ## Current Position
 
 - **Week:** 03 — Data Stores and Database Scaling
 - **Current position:** Week 02 is complete. Lessons 01–06, formal assessments, Lesson 07 scenario review, practical component explanation, and weekly review are documented. Week 03 has started with the relational-versus-NoSQL opening question.
-- **Next session plan:** Continue Week 03 Lesson 1: relational versus NoSQL data stores, using the URL Shortener as the running example. The Week 02 drawing binary archive is deferred optional cleanup and does not block completion.
+- **Next session plan:** Continue Week 03 through the URL Shortener's first working vertical slice. The local environment is set up: Python 3.12.7, FastAPI and Uvicorn installed, `/health` endpoint working, and `/docs` verified. Project work has begun in `projects/url-shortener/`; next, implement and verify request validation, then move to persistence. Use AI to accelerate routine scaffolding while explaining and testing the result. The Week 02 drawing binary archive is deferred optional cleanup and does not block completion.
 - **Running case study:** URL shortener
 - **Week 02 README:** [Lesson and assessment tracker](weeks/week-02/README.md)
 - **Lesson 01 notes:** [DNS](weeks/week-02/lessons/01-dns.md)
