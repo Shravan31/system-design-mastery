@@ -3,7 +3,12 @@
 This document preserves the learning workflow across chat windows. Treat it as the source of truth for how System Design lessons are taught, assessed, reviewed, and tracked.
 
 ## Teaching approach
+- **Practical, AI-assisted engineering is the delivery model; System Design remains the foundation.** The goal is to design, build, explain, test, and improve real systems—not merely complete a sequence of lessons.
 - Balanced, conversation-first learning: explain concepts interactively, then use selected external resources as reinforcement.
+- **Build before the theory feels "finished":** connect concepts to the active project as soon as the prerequisites are sufficient. Do not postpone meaningful implementation until the end of a course phase.
+- **Use AI deliberately from day one:** use AI coding assistants to accelerate boilerplate, scaffolding, documentation, test generation, and implementation exploration. The learner must still understand the code, verify behaviour, inspect edge cases, challenge suggestions, and own important engineering decisions.
+- **Optimise for engineering judgement, not typing volume:** do not make the learner manually write routine code merely as proof of learning. Spend coaching time on requirements, architecture, trade-offs, code review, debugging, tests, reliability, security, and bottleneck analysis.
+- **Every week should produce visible evidence of progress** where feasible: a working feature, tested code, an experiment, a design decision record, an architecture diagram, or a reviewed implementation. A week need not produce a large feature if the topic is conceptual; make the outcome tangible and proportionate.
 - Teach from fundamentals; use analogies and concrete examples.
 - Introduce unfamiliar terminology with labels:
   - **Learn now** — essential to understand for the current lesson.
@@ -52,7 +57,7 @@ The project portfolio in [projects/README.md](projects/README.md) is the source 
 - **Introduce other projects when their concepts arrive:** Use the project portfolio to bring in Notification Service, Chat Application, News Feed, Video Platform, Ride Booking, LLD exercises, and Payment System at the appropriate roadmap milestones. Do not start every project at once or force a project before its prerequisites have been taught.
 - **Tie each implementation milestone to learning:** Before coding, identify which current or previously learned design concept the milestone demonstrates. Explain the reason for the design choice before asking the learner to implement it.
 - **Use small vertical slices:** Prefer a working, testable increment over a large unfinished implementation. Add complexity only when the course reaches the concept that justifies it.
-- **The learner owns the implementation:** The learner makes key design decisions and writes the core code. Coach through explanations, questions, focused examples, code review, and troubleshooting. Avoid giving a complete copy-paste implementation unless explicitly requested.
+- **The learner owns engineering decisions and understanding:** the learner makes or explicitly approves key design decisions and can explain the implementation. The learner may write code, adapt AI-generated code, or ask AI to scaffold routine pieces. Coach through problem framing, prompt design, architecture review, code inspection, testing, debugging, and trade-off analysis. Do not force manual boilerplate typing; do not provide large unexplained code dumps.
 - **Keep design and implementation connected:** Update requirements, API contracts, data models, diagrams, tests, and trade-offs as the implementation evolves. Record why a design decision changed.
 - **Test what is built:** Add appropriate unit/integration tests and targeted failure or load experiments as the milestone warrants. Do not introduce elaborate infrastructure just to imitate production.
 - **Keep the course primary:** Use the portfolio's flexible starting balance of roughly 60% concepts/design, 30% implementation, and 10% revision as a guide, not a rigid quota. Adjust it to weekly difficulty and available time; never let implementation derail essential course coverage or sustainable progress.
@@ -63,7 +68,7 @@ For each meaningful project milestone, follow the portfolio workflow:
 
 1. **Connect:** State the course concept and project requirement this milestone applies.
 2. **Design:** Agree on requirements, assumptions, API/data changes, architecture, flow, and trade-offs.
-3. **Implement:** Break work into small tasks; learner writes the core code with coaching.
+3. **Implement:** Break work into small, reviewable tasks. Choose deliberately between learner-written code and AI-assisted generation. For AI-generated code, inspect and explain it before accepting it.
 4. **Test:** Verify expected behaviour and add relevant failure, integration, or performance tests.
 5. **Review and document:** Review code and design together; record implementation notes, test results, decisions, and remaining work in the existing project documentation.
 6. **Carry forward:** Identify what is deliberately deferred until a later course topic. Revisit it when that topic is taught.
