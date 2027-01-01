@@ -2,8 +2,8 @@
 
 **Goal:** Prepare for product-company HLD and LLD interviews while developing sound engineering judgement.
 **Starting point:** Intermediate — APIs, databases, and client-server architecture.
-**Time:** 5–7 hours/week.
-**Split:** Approximately 65% HLD / 35% LLD, with DSA practice in parallel.
+**Time:** Plan around the learner's currently stated 8–10 hours/week when available; treat this as a ceiling/working budget, not a target to fill. Reconfirm if circumstances change.
+**Split:** Preserve HLD/LLD coverage across the 24 weeks, with DSA practice in parallel. Delivery is practical and AI-assisted: build alongside concepts rather than waiting for theory to finish.
 
 | Phase | Weeks | Focus | Main deliverable |
 |---|---:|---|---|
@@ -14,13 +14,15 @@
 | 5 | 17–20 | Advanced HLD and trade-offs | Payment system design |
 | 6 | 21–24 | Interview simulation | Design portfolio and mock reviews |
 
-## Weekly cadence
+## Weekly cadence and learning allocation
 
-- **Learn:** 2 hours.
-- **Read / documentation:** 1 hour.
-- **Build:** 1.5 hours.
-- **Design problem or DSA:** 1.5 hours.
-- **Review:** 1 hour.
+Use the learner's available time (currently around 8–10 hours/week) without treating every hour as mandatory. A flexible starting allocation is:
+- **System Design foundations and architecture:** ~40%.
+- **Hands-on project engineering:** ~30%.
+- **AI-assisted engineering practice:** ~20%.
+- **Revision and assessment:** ~10%.
+
+These are planning proportions, not separate tracks that create extra workload. Combine them inside the active project wherever possible. Every week should aim for a tangible outcome—working feature, tests, experiment, design decision, reviewed code, or a concise architecture artifact. Use AI for scaffolding and routine implementation when useful; verify and understand all accepted output.
 
 ## Phase outcomes
 
